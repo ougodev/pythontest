@@ -1,0 +1,3322 @@
+{
+  "exam_1": [
+    {
+      "question": "Question 1 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 1 of exam 1"
+    },
+    {
+      "question": "Question 2 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 2 of exam 1"
+    },
+    {
+      "question": "Question 3 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 1"
+    },
+    {
+      "question": "Question 4 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 4 of exam 1"
+    },
+    {
+      "question": "Question 5 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 5 of exam 1"
+    },
+    {
+      "question": "Question 6 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 6 of exam 1"
+    },
+    {
+      "question": "Question 7 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 7 of exam 1"
+    },
+    {
+      "question": "Question 8 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 8 of exam 1"
+    },
+    {
+      "question": "Question 9 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 9 of exam 1"
+    },
+    {
+      "question": "Question 10 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 10 of exam 1"
+    },
+    {
+      "question": "Question 11 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 11 of exam 1"
+    },
+    {
+      "question": "Question 12 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 1"
+    },
+    {
+      "question": "Question 13 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 13 of exam 1"
+    },
+    {
+      "question": "Question 14 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 14 of exam 1"
+    },
+    {
+      "question": "Question 15 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 15 of exam 1"
+    },
+    {
+      "question": "Question 16 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 16 of exam 1"
+    },
+    {
+      "question": "Question 17 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 17 of exam 1"
+    },
+    {
+      "question": "Question 18 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 18 of exam 1"
+    },
+    {
+      "question": "Question 19 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 19 of exam 1"
+    },
+    {
+      "question": "Question 20 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 20 of exam 1"
+    },
+    {
+      "question": "Question 21 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 21 of exam 1"
+    },
+    {
+      "question": "Question 22 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 22 of exam 1"
+    },
+    {
+      "question": "Question 23 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 23 of exam 1"
+    },
+    {
+      "question": "Question 24 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 24 of exam 1"
+    },
+    {
+      "question": "Question 25 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 1"
+    },
+    {
+      "question": "Question 26 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 26 of exam 1"
+    },
+    {
+      "question": "Question 27 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 27 of exam 1"
+    },
+    {
+      "question": "Question 28 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 28 of exam 1"
+    },
+    {
+      "question": "Question 29 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 29 of exam 1"
+    },
+    {
+      "question": "Question 30 from Exam 1",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 30 of exam 1"
+    }
+  ],
+  "exam_2": [
+    {
+      "question": "Question 1 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 1 of exam 2"
+    },
+    {
+      "question": "Question 2 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 2 of exam 2"
+    },
+    {
+      "question": "Question 3 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 2"
+    },
+    {
+      "question": "Question 4 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 4 of exam 2"
+    },
+    {
+      "question": "Question 5 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 5 of exam 2"
+    },
+    {
+      "question": "Question 6 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 6 of exam 2"
+    },
+    {
+      "question": "Question 7 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 7 of exam 2"
+    },
+    {
+      "question": "Question 8 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 8 of exam 2"
+    },
+    {
+      "question": "Question 9 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 9 of exam 2"
+    },
+    {
+      "question": "Question 10 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 10 of exam 2"
+    },
+    {
+      "question": "Question 11 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 11 of exam 2"
+    },
+    {
+      "question": "Question 12 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 2"
+    },
+    {
+      "question": "Question 13 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 13 of exam 2"
+    },
+    {
+      "question": "Question 14 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 14 of exam 2"
+    },
+    {
+      "question": "Question 15 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 15 of exam 2"
+    },
+    {
+      "question": "Question 16 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 16 of exam 2"
+    },
+    {
+      "question": "Question 17 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 17 of exam 2"
+    },
+    {
+      "question": "Question 18 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 18 of exam 2"
+    },
+    {
+      "question": "Question 19 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 19 of exam 2"
+    },
+    {
+      "question": "Question 20 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 20 of exam 2"
+    },
+    {
+      "question": "Question 21 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 21 of exam 2"
+    },
+    {
+      "question": "Question 22 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 22 of exam 2"
+    },
+    {
+      "question": "Question 23 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 23 of exam 2"
+    },
+    {
+      "question": "Question 24 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 24 of exam 2"
+    },
+    {
+      "question": "Question 25 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 2"
+    },
+    {
+      "question": "Question 26 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 26 of exam 2"
+    },
+    {
+      "question": "Question 27 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 27 of exam 2"
+    },
+    {
+      "question": "Question 28 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 28 of exam 2"
+    },
+    {
+      "question": "Question 29 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 29 of exam 2"
+    },
+    {
+      "question": "Question 30 from Exam 2",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 30 of exam 2"
+    }
+  ],
+  "exam_3": [
+    {
+      "question": "Question 1 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 1 of exam 3"
+    },
+    {
+      "question": "Question 2 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 2 of exam 3"
+    },
+    {
+      "question": "Question 3 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 3 of exam 3"
+    },
+    {
+      "question": "Question 4 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 4 of exam 3"
+    },
+    {
+      "question": "Question 5 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 5 of exam 3"
+    },
+    {
+      "question": "Question 6 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 6 of exam 3"
+    },
+    {
+      "question": "Question 7 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 7 of exam 3"
+    },
+    {
+      "question": "Question 8 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 8 of exam 3"
+    },
+    {
+      "question": "Question 9 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 9 of exam 3"
+    },
+    {
+      "question": "Question 10 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 10 of exam 3"
+    },
+    {
+      "question": "Question 11 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 11 of exam 3"
+    },
+    {
+      "question": "Question 12 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 12 of exam 3"
+    },
+    {
+      "question": "Question 13 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 13 of exam 3"
+    },
+    {
+      "question": "Question 14 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 14 of exam 3"
+    },
+    {
+      "question": "Question 15 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 15 of exam 3"
+    },
+    {
+      "question": "Question 16 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 16 of exam 3"
+    },
+    {
+      "question": "Question 17 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 17 of exam 3"
+    },
+    {
+      "question": "Question 18 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 18 of exam 3"
+    },
+    {
+      "question": "Question 19 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 19 of exam 3"
+    },
+    {
+      "question": "Question 20 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 20 of exam 3"
+    },
+    {
+      "question": "Question 21 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 21 of exam 3"
+    },
+    {
+      "question": "Question 22 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 22 of exam 3"
+    },
+    {
+      "question": "Question 23 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 23 of exam 3"
+    },
+    {
+      "question": "Question 24 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 24 of exam 3"
+    },
+    {
+      "question": "Question 25 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 25 of exam 3"
+    },
+    {
+      "question": "Question 26 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 26 of exam 3"
+    },
+    {
+      "question": "Question 27 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 27 of exam 3"
+    },
+    {
+      "question": "Question 28 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 28 of exam 3"
+    },
+    {
+      "question": "Question 29 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 29 of exam 3"
+    },
+    {
+      "question": "Question 30 from Exam 3",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 30 of exam 3"
+    }
+  ],
+  "exam_4": [
+    {
+      "question": "Question 1 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 1 of exam 4"
+    },
+    {
+      "question": "Question 2 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 2 of exam 4"
+    },
+    {
+      "question": "Question 3 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 4"
+    },
+    {
+      "question": "Question 4 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 4 of exam 4"
+    },
+    {
+      "question": "Question 5 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 5 of exam 4"
+    },
+    {
+      "question": "Question 6 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 6 of exam 4"
+    },
+    {
+      "question": "Question 7 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 7 of exam 4"
+    },
+    {
+      "question": "Question 8 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A,C",
+      "explanation": "Explanation for question 8 of exam 4"
+    },
+    {
+      "question": "Question 9 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 9 of exam 4"
+    },
+    {
+      "question": "Question 10 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 10 of exam 4"
+    },
+    {
+      "question": "Question 11 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 11 of exam 4"
+    },
+    {
+      "question": "Question 12 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 4"
+    },
+    {
+      "question": "Question 13 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 13 of exam 4"
+    },
+    {
+      "question": "Question 14 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 14 of exam 4"
+    },
+    {
+      "question": "Question 15 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 15 of exam 4"
+    },
+    {
+      "question": "Question 16 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 16 of exam 4"
+    },
+    {
+      "question": "Question 17 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 17 of exam 4"
+    },
+    {
+      "question": "Question 18 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 18 of exam 4"
+    },
+    {
+      "question": "Question 19 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 19 of exam 4"
+    },
+    {
+      "question": "Question 20 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 20 of exam 4"
+    },
+    {
+      "question": "Question 21 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 21 of exam 4"
+    },
+    {
+      "question": "Question 22 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 22 of exam 4"
+    },
+    {
+      "question": "Question 23 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 23 of exam 4"
+    },
+    {
+      "question": "Question 24 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 24 of exam 4"
+    },
+    {
+      "question": "Question 25 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 25 of exam 4"
+    },
+    {
+      "question": "Question 26 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 26 of exam 4"
+    },
+    {
+      "question": "Question 27 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 27 of exam 4"
+    },
+    {
+      "question": "Question 28 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 28 of exam 4"
+    },
+    {
+      "question": "Question 29 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 29 of exam 4"
+    },
+    {
+      "question": "Question 30 from Exam 4",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 30 of exam 4"
+    }
+  ],
+  "exam_5": [
+    {
+      "question": "Question 1 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 1 of exam 5"
+    },
+    {
+      "question": "Question 2 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 2 of exam 5"
+    },
+    {
+      "question": "Question 3 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 3 of exam 5"
+    },
+    {
+      "question": "Question 4 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 4 of exam 5"
+    },
+    {
+      "question": "Question 5 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B,D",
+      "explanation": "Explanation for question 5 of exam 5"
+    },
+    {
+      "question": "Question 6 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 6 of exam 5"
+    },
+    {
+      "question": "Question 7 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 7 of exam 5"
+    },
+    {
+      "question": "Question 8 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 8 of exam 5"
+    },
+    {
+      "question": "Question 9 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 9 of exam 5"
+    },
+    {
+      "question": "Question 10 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 10 of exam 5"
+    },
+    {
+      "question": "Question 11 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 11 of exam 5"
+    },
+    {
+      "question": "Question 12 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 12 of exam 5"
+    },
+    {
+      "question": "Question 13 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 13 of exam 5"
+    },
+    {
+      "question": "Question 14 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 14 of exam 5"
+    },
+    {
+      "question": "Question 15 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 15 of exam 5"
+    },
+    {
+      "question": "Question 16 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 16 of exam 5"
+    },
+    {
+      "question": "Question 17 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 17 of exam 5"
+    },
+    {
+      "question": "Question 18 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 18 of exam 5"
+    },
+    {
+      "question": "Question 19 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 19 of exam 5"
+    },
+    {
+      "question": "Question 20 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 20 of exam 5"
+    },
+    {
+      "question": "Question 21 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 21 of exam 5"
+    },
+    {
+      "question": "Question 22 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 22 of exam 5"
+    },
+    {
+      "question": "Question 23 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 23 of exam 5"
+    },
+    {
+      "question": "Question 24 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 24 of exam 5"
+    },
+    {
+      "question": "Question 25 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 5"
+    },
+    {
+      "question": "Question 26 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 26 of exam 5"
+    },
+    {
+      "question": "Question 27 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 27 of exam 5"
+    },
+    {
+      "question": "Question 28 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 28 of exam 5"
+    },
+    {
+      "question": "Question 29 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 29 of exam 5"
+    },
+    {
+      "question": "Question 30 from Exam 5",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 30 of exam 5"
+    }
+  ],
+  "exam_6": [
+    {
+      "question": "Question 1 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 1 of exam 6"
+    },
+    {
+      "question": "Question 2 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 2 of exam 6"
+    },
+    {
+      "question": "Question 3 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 3 of exam 6"
+    },
+    {
+      "question": "Question 4 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 4 of exam 6"
+    },
+    {
+      "question": "Question 5 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 5 of exam 6"
+    },
+    {
+      "question": "Question 6 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 6 of exam 6"
+    },
+    {
+      "question": "Question 7 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 7 of exam 6"
+    },
+    {
+      "question": "Question 8 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 8 of exam 6"
+    },
+    {
+      "question": "Question 9 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 9 of exam 6"
+    },
+    {
+      "question": "Question 10 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 10 of exam 6"
+    },
+    {
+      "question": "Question 11 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 11 of exam 6"
+    },
+    {
+      "question": "Question 12 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 6"
+    },
+    {
+      "question": "Question 13 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 13 of exam 6"
+    },
+    {
+      "question": "Question 14 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 14 of exam 6"
+    },
+    {
+      "question": "Question 15 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 15 of exam 6"
+    },
+    {
+      "question": "Question 16 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 16 of exam 6"
+    },
+    {
+      "question": "Question 17 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 17 of exam 6"
+    },
+    {
+      "question": "Question 18 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 18 of exam 6"
+    },
+    {
+      "question": "Question 19 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 19 of exam 6"
+    },
+    {
+      "question": "Question 20 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 20 of exam 6"
+    },
+    {
+      "question": "Question 21 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 21 of exam 6"
+    },
+    {
+      "question": "Question 22 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 22 of exam 6"
+    },
+    {
+      "question": "Question 23 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 23 of exam 6"
+    },
+    {
+      "question": "Question 24 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 24 of exam 6"
+    },
+    {
+      "question": "Question 25 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 6"
+    },
+    {
+      "question": "Question 26 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 26 of exam 6"
+    },
+    {
+      "question": "Question 27 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 27 of exam 6"
+    },
+    {
+      "question": "Question 28 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 28 of exam 6"
+    },
+    {
+      "question": "Question 29 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 29 of exam 6"
+    },
+    {
+      "question": "Question 30 from Exam 6",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 30 of exam 6"
+    }
+  ],
+  "exam_7": [
+    {
+      "question": "Question 1 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 1 of exam 7"
+    },
+    {
+      "question": "Question 2 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 2 of exam 7"
+    },
+    {
+      "question": "Question 3 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 3 of exam 7"
+    },
+    {
+      "question": "Question 4 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 4 of exam 7"
+    },
+    {
+      "question": "Question 5 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 5 of exam 7"
+    },
+    {
+      "question": "Question 6 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 6 of exam 7"
+    },
+    {
+      "question": "Question 7 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 7 of exam 7"
+    },
+    {
+      "question": "Question 8 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 8 of exam 7"
+    },
+    {
+      "question": "Question 9 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 9 of exam 7"
+    },
+    {
+      "question": "Question 10 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 10 of exam 7"
+    },
+    {
+      "question": "Question 11 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 11 of exam 7"
+    },
+    {
+      "question": "Question 12 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 7"
+    },
+    {
+      "question": "Question 13 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 13 of exam 7"
+    },
+    {
+      "question": "Question 14 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 14 of exam 7"
+    },
+    {
+      "question": "Question 15 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 15 of exam 7"
+    },
+    {
+      "question": "Question 16 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 16 of exam 7"
+    },
+    {
+      "question": "Question 17 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 17 of exam 7"
+    },
+    {
+      "question": "Question 18 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 18 of exam 7"
+    },
+    {
+      "question": "Question 19 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 19 of exam 7"
+    },
+    {
+      "question": "Question 20 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 20 of exam 7"
+    },
+    {
+      "question": "Question 21 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 21 of exam 7"
+    },
+    {
+      "question": "Question 22 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 22 of exam 7"
+    },
+    {
+      "question": "Question 23 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 23 of exam 7"
+    },
+    {
+      "question": "Question 24 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 24 of exam 7"
+    },
+    {
+      "question": "Question 25 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 7"
+    },
+    {
+      "question": "Question 26 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 26 of exam 7"
+    },
+    {
+      "question": "Question 27 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 27 of exam 7"
+    },
+    {
+      "question": "Question 28 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 28 of exam 7"
+    },
+    {
+      "question": "Question 29 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 29 of exam 7"
+    },
+    {
+      "question": "Question 30 from Exam 7",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 30 of exam 7"
+    }
+  ],
+  "exam_8": [
+    {
+      "question": "Question 1 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 1 of exam 8"
+    },
+    {
+      "question": "Question 2 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 2 of exam 8"
+    },
+    {
+      "question": "Question 3 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 8"
+    },
+    {
+      "question": "Question 4 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 4 of exam 8"
+    },
+    {
+      "question": "Question 5 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 5 of exam 8"
+    },
+    {
+      "question": "Question 6 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 6 of exam 8"
+    },
+    {
+      "question": "Question 7 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 7 of exam 8"
+    },
+    {
+      "question": "Question 8 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B,C",
+      "explanation": "Explanation for question 8 of exam 8"
+    },
+    {
+      "question": "Question 9 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 9 of exam 8"
+    },
+    {
+      "question": "Question 10 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 10 of exam 8"
+    },
+    {
+      "question": "Question 11 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 11 of exam 8"
+    },
+    {
+      "question": "Question 12 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 12 of exam 8"
+    },
+    {
+      "question": "Question 13 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 13 of exam 8"
+    },
+    {
+      "question": "Question 14 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 14 of exam 8"
+    },
+    {
+      "question": "Question 15 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 15 of exam 8"
+    },
+    {
+      "question": "Question 16 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 16 of exam 8"
+    },
+    {
+      "question": "Question 17 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 17 of exam 8"
+    },
+    {
+      "question": "Question 18 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 18 of exam 8"
+    },
+    {
+      "question": "Question 19 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 19 of exam 8"
+    },
+    {
+      "question": "Question 20 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 20 of exam 8"
+    },
+    {
+      "question": "Question 21 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 21 of exam 8"
+    },
+    {
+      "question": "Question 22 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 22 of exam 8"
+    },
+    {
+      "question": "Question 23 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 23 of exam 8"
+    },
+    {
+      "question": "Question 24 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 24 of exam 8"
+    },
+    {
+      "question": "Question 25 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 8"
+    },
+    {
+      "question": "Question 26 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 26 of exam 8"
+    },
+    {
+      "question": "Question 27 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 27 of exam 8"
+    },
+    {
+      "question": "Question 28 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 28 of exam 8"
+    },
+    {
+      "question": "Question 29 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 29 of exam 8"
+    },
+    {
+      "question": "Question 30 from Exam 8",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 30 of exam 8"
+    }
+  ],
+  "exam_9": [
+    {
+      "question": "Question 1 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 1 of exam 9"
+    },
+    {
+      "question": "Question 2 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 2 of exam 9"
+    },
+    {
+      "question": "Question 3 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 9"
+    },
+    {
+      "question": "Question 4 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 4 of exam 9"
+    },
+    {
+      "question": "Question 5 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 5 of exam 9"
+    },
+    {
+      "question": "Question 6 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 6 of exam 9"
+    },
+    {
+      "question": "Question 7 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 7 of exam 9"
+    },
+    {
+      "question": "Question 8 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 8 of exam 9"
+    },
+    {
+      "question": "Question 9 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 9 of exam 9"
+    },
+    {
+      "question": "Question 10 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 10 of exam 9"
+    },
+    {
+      "question": "Question 11 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 11 of exam 9"
+    },
+    {
+      "question": "Question 12 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 12 of exam 9"
+    },
+    {
+      "question": "Question 13 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 13 of exam 9"
+    },
+    {
+      "question": "Question 14 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 14 of exam 9"
+    },
+    {
+      "question": "Question 15 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 15 of exam 9"
+    },
+    {
+      "question": "Question 16 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 16 of exam 9"
+    },
+    {
+      "question": "Question 17 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 17 of exam 9"
+    },
+    {
+      "question": "Question 18 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A,D",
+      "explanation": "Explanation for question 18 of exam 9"
+    },
+    {
+      "question": "Question 19 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 19 of exam 9"
+    },
+    {
+      "question": "Question 20 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 20 of exam 9"
+    },
+    {
+      "question": "Question 21 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 21 of exam 9"
+    },
+    {
+      "question": "Question 22 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 22 of exam 9"
+    },
+    {
+      "question": "Question 23 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 23 of exam 9"
+    },
+    {
+      "question": "Question 24 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 24 of exam 9"
+    },
+    {
+      "question": "Question 25 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 25 of exam 9"
+    },
+    {
+      "question": "Question 26 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 26 of exam 9"
+    },
+    {
+      "question": "Question 27 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 27 of exam 9"
+    },
+    {
+      "question": "Question 28 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 28 of exam 9"
+    },
+    {
+      "question": "Question 29 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 29 of exam 9"
+    },
+    {
+      "question": "Question 30 from Exam 9",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 30 of exam 9"
+    }
+  ],
+  "exam_10": [
+    {
+      "question": "Question 1 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 1 of exam 10"
+    },
+    {
+      "question": "Question 2 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 2 of exam 10"
+    },
+    {
+      "question": "Question 3 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 3 of exam 10"
+    },
+    {
+      "question": "Question 4 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 4 of exam 10"
+    },
+    {
+      "question": "Question 5 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 5 of exam 10"
+    },
+    {
+      "question": "Question 6 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 6 of exam 10"
+    },
+    {
+      "question": "Question 7 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 7 of exam 10"
+    },
+    {
+      "question": "Question 8 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 8 of exam 10"
+    },
+    {
+      "question": "Question 9 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 9 of exam 10"
+    },
+    {
+      "question": "Question 10 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 10 of exam 10"
+    },
+    {
+      "question": "Question 11 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 11 of exam 10"
+    },
+    {
+      "question": "Question 12 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 12 of exam 10"
+    },
+    {
+      "question": "Question 13 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 13 of exam 10"
+    },
+    {
+      "question": "Question 14 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 14 of exam 10"
+    },
+    {
+      "question": "Question 15 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 15 of exam 10"
+    },
+    {
+      "question": "Question 16 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 16 of exam 10"
+    },
+    {
+      "question": "Question 17 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 17 of exam 10"
+    },
+    {
+      "question": "Question 18 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "D",
+      "explanation": "Explanation for question 18 of exam 10"
+    },
+    {
+      "question": "Question 19 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 19 of exam 10"
+    },
+    {
+      "question": "Question 20 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 20 of exam 10"
+    },
+    {
+      "question": "Question 21 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 21 of exam 10"
+    },
+    {
+      "question": "Question 22 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 22 of exam 10"
+    },
+    {
+      "question": "Question 23 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 23 of exam 10"
+    },
+    {
+      "question": "Question 24 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 24 of exam 10"
+    },
+    {
+      "question": "Question 25 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 25 of exam 10"
+    },
+    {
+      "question": "Question 26 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 26 of exam 10"
+    },
+    {
+      "question": "Question 27 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C",
+      "explanation": "Explanation for question 27 of exam 10"
+    },
+    {
+      "question": "Question 28 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "A",
+      "explanation": "Explanation for question 28 of exam 10"
+    },
+    {
+      "question": "Question 29 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "C,D",
+      "explanation": "Explanation for question 29 of exam 10"
+    },
+    {
+      "question": "Question 30 from Exam 10",
+      "options": [
+        "A. Option A",
+        "B. Option B",
+        "C. Option C",
+        "D. Option D"
+      ],
+      "correct_answer": "B",
+      "explanation": "Explanation for question 30 of exam 10"
+    }
+  ]
+}

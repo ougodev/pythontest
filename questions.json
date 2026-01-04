@@ -1,0 +1,3308 @@
+{
+  "exam_1": [
+    {
+      "question": "What will the output be after executing the following code snippet?\nprint(9** 3 ** 0 ** 1)",
+      "options": [
+        "A. 3",
+        "B. 9",
+        "C. 1",
+        "D. 18"
+      ],
+      "correct_answer": "B",
+      "explanation": "The ** operator is used to raise the number on the left to the power of the exponent of the right. The expression is evaluated from the right to left, and therefore it results in 9**0, which is 9."
+    },
+    {
+      "question": "What will the output be, if we run the following code?\nweekdays = (\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\")\nweekdays.append(\"Friday\")\nprint (weekdays)",
+      "options": [
+        "A. Monday, Tuesday, Wednesday, Thursday",
+        "B. Friday",
+        "C. None",
+        "D. AttributeError: 'tuple' object has no attribute 'append'"
+      ],
+      "correct_answer": "D",
+      "explanation": "Tuples are immutable and cannot be amended once created."
+    },
+    {
+      "question": "How many times will it print \"#\"?\nif x!=10:\n    print(\"#\")\n    if x<8:\n        print(\"#\")\n    elif x==10:\n        print(\"#\")\n    else:\n        print(\"#\")\nelse:\n    print(\"#\"*3)",
+      "options": [
+        "A. 3",
+        "B. 1",
+        "C. 2",
+        "D. 4"
+      ],
+      "correct_answer": "A",
+      "explanation": "The program will print '#' 3 times. The outer most if statement is false, so the if block is ignored, and the else block (print(\"#\"*3)) is executed."
+    },
+    {
+      "question": "What is the output of this code when \"robert\" is entered by the user when prompted?\nname = input()\nprint(name == \" Robert \")",
+      "options": [
+        "A. True",
+        "B. error",
+        "C. Robert",
+        "D. False"
+      ],
+      "correct_answer": "D",
+      "explanation": "The == operator compares two values. Python is case sensitive. The value robert is not the same as Robert."
+    },
+    {
+      "question": "What would be printed to the console after the following code is executed?\ni=0\nwhile i < 1:\n    print('Hello', end=\", \")\n    i += 1\nelse:\n    print(\"World\")",
+      "options": [
+        "A. Hello",
+        "B. \"Hello\", World",
+        "C. Hello World",
+        "D. Hello, World"
+      ],
+      "correct_answer": "D",
+      "explanation": "The loop will print Hello once before entering into else clause, after i has is incremented by 1."
+    },
+    {
+      "question": "What will the output be after executing the following code?\nTupl = ['Python', 'Tuple']\nprint(tuple(Tupl))",
+      "options": [
+        "A. ('Python', 'Tuple')",
+        "B. [Python, Tuple]",
+        "C. ['Python', 'Tuple']",
+        "D. (Python, Tuple)"
+      ],
+      "correct_answer": "A",
+      "explanation": "The answer is ('Python', 'Tuple') because the tuple() converts the list to type tuple, keeping the same list elements."
+    },
+    {
+      "question": "What is the output when the following code snippet is run:\nmilk_left = \"None\"\nif milk_left:\n    print(\"Groceries trip pending!\")\nelse:\n    print(\"Let's enjoy a bowl of cereals\")",
+      "options": [
+        "A. Error",
+        "B. None",
+        "C. Let's enjoy a bowl of cereals",
+        "D. Groceries trip pending"
+      ],
+      "correct_answer": "D",
+      "explanation": "If the value of a variable is non-zero or non-empty, bool(non_empty_variable) will evaluate to True. Hence the if clause is passed (bool(\"None\") = True) and 'Groceries trip pending' is printed to the console."
+    },
+    {
+      "question": "What will the output be after executing the following code?\ndef put(x):\n    return [6]\nval = [0, 1, 2, 3, 4, 5]\ny = put(val);\nprint(y)",
+      "options": [
+        "A. [6]",
+        "B. [0, 1, 2, 3, 4, 5]",
+        "C. -6",
+        "D. (0,1,2,3,4)"
+      ],
+      "correct_answer": "A",
+      "explanation": "The list is passed to the function, which returns a list containing one element. The returned value is stored in y, overwriting the old value which was [0, 1, 2, 3, 4, 5]. The new list is then printed."
+    },
+    {
+      "question": "What will the output be after executing the following code?\nDict = dict({1: 'Python', 2: 'Dictionaries'})\nprint(Dict)",
+      "options": [
+        "A. dict{'Python', 'Dictionaries'}",
+        "B. dict({'Python', 'Dictionaries'})",
+        "C. {'Python', 'Dictionaries'}",
+        "D. {1: 'Python', 2: 'Dictionaries'}"
+      ],
+      "correct_answer": "D",
+      "explanation": "The program will print out {1: 'Python', 2: 'Dictionaries'}, which is the value of type dict that was assigned to the variable Dict."
+    },
+    {
+      "question": "What is the output of this code after the user inputs \"Python\" when prompted?\nword = input()\nprint(word*3)",
+      "options": [
+        "A. PythonPythonPython",
+        "B. error",
+        "C. Python*3",
+        "D. Python Python Python"
+      ],
+      "correct_answer": "A",
+      "explanation": "The value stored inside word is Python, without a trailing space. The program will then print the same string 3 times, without adding a space in between the words."
+    },
+    {
+      "question": "What will the output be after running the following code?\ndef put(x):\n    x[-1] = 6\nval = [0, 1, 2, 3, 4, 5]\nput(val);\nprint(val)",
+      "options": [
+        "A. [0,1,2,3,4,5]",
+        "B. (0,1,2,3,4,5,6)",
+        "C. [0, 1, 2, 3, 4, 6]",
+        "D. [1,2,3,4,5,6]"
+      ],
+      "correct_answer": "C",
+      "explanation": "The answer is [0, 1, 2, 3, 4, 6]. Even though the function does not return a value, it does change the value of the last element in the list x, which can be accessed and inspected outside the function."
+    },
+    {
+      "question": "What will the output be, if we execute the following code?\nDict = {'Name': 'Python', 1: [1, 2, 3, 4], 2: \"hi\"}\nprint(Dict)",
+      "options": [
+        "A. {'Name': 'Python', [1, 2, 3, 4], 'hi'}",
+        "B. {'Name': 'Python', 1: [1, 2, 3, 4], 2: 'hi'}",
+        "C. Syntax Error",
+        "D. {'Python', [1, 2, 3, 4], 'hi'}"
+      ],
+      "correct_answer": "B",
+      "explanation": "The answer is {'Name': 'Python', 1: [1, 2, 3, 4], 2: 'hi'}. The print statement displays the key-value pairs in the dictionary. The values of keys in dictionaries can be lists, strings, or tuples."
+    },
+    {
+      "question": "What will the output be, if we run the following code?\nlst1 = [0,1]\nlst2 = [1,0]\nfor x in lst1:\n    for y in lst2:\n        print(x,y)",
+      "options": [
+        "A. 0 1\\n1 1\\n0 0\\n1 0",
+        "B. 0 1\\n0 0\\n1 1\\n1 0",
+        "C. 0 1\\n0 0\\n1 0\\n1 1",
+        "D. 0 1\\n1 1\\n1 0\\n0 0"
+      ],
+      "correct_answer": "B",
+      "explanation": "For each of the element in lst1, every element in the lst2 will be printed. Hence 0 1 and 0 0 in the first iteration are printed in the first iteration of the outer loop; and 1 1 1 0 are printed in the second iteration of the outer loop."
+    },
+    {
+      "question": "What will the output be after executing the following code?\nprint(\"Hello\",\"\\nPython!\")",
+      "options": [
+        "A. Hello \"\\nPython!\"",
+        "B. Hello Python!",
+        "C. Hello\\nPython!",
+        "D. Hello \\nPython!"
+      ],
+      "correct_answer": "C",
+      "explanation": "The \\n is an escape character for a new line. The program will print Hello on one line, before shifting to a new line to print Python."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nfull_name = \"robert method karamagi\"\nprint(full_name.title())",
+      "options": [
+        "A. Robert method karamagi",
+        "B. Robert method Karamagi",
+        "C. Robert Method Karamagi",
+        "D. ROBERT METHOD KARAMAGI"
+      ],
+      "correct_answer": "C",
+      "explanation": "The title() method capitalizes the first letter of each of the words."
+    },
+    {
+      "question": "What will the output be after calling the following function?\ndef sum(a,b):\n    return a * b\n    return a + b\nprint(sum(2,3))",
+      "options": [
+        "A. 6",
+        "B. Syntax Error",
+        "C. 6 5",
+        "D. 5"
+      ],
+      "correct_answer": "A",
+      "explanation": "As soon as a return statement is executed, the function terminates and anything after that return statement will be ignored."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nage = 19\nprint(not age > 18 and age < 20)",
+      "options": [
+        "A. 19",
+        "B. SyntaxError",
+        "C. True",
+        "D. False"
+      ],
+      "correct_answer": "D",
+      "explanation": "The expression inside the print statement will evaluate two statements, and will return True if both statements are true. Although the given age falls between 18 and 20, there is a not operator in front of the clause - which negates the value. The first statement not age > 18 evaluates to False, and the second statement age < 20 evaluates to True."
+    },
+    {
+      "question": "What would be printed to the console after the following code is executed?\nfor num in range(1, 10, 2):\n    print(num, end=\",\")",
+      "options": [
+        "A. 2,4,6,8,10",
+        "B. 2,4,6,8",
+        "C. 1,3,5,7,9",
+        "D. 1,3,7,9"
+      ],
+      "correct_answer": "C",
+      "explanation": "The for loop will start from 1 and go up to (and not including) 10, with a step value of 2. Only the alternate numbers are printed due to the step value of 2."
+    },
+    {
+      "question": "What will the output be after executing the following code snippet?\nprogramming_language = \"Python 3\"\nprint(programming_language[-1])",
+      "options": [
+        "A. Nothing is printed",
+        "B. 3",
+        "C. -1",
+        "D. P"
+      ],
+      "correct_answer": "B",
+      "explanation": "In Python, strings are represented as arrays, where elements can be accessed using their index position. The -1 is the first index from the other end of the array (i.e.: the last element), hence 3, being the last element in the string/array, is retrieved."
+    },
+    {
+      "question": "What will the output be, if we run the following code?\ndict1 = {1:\"One\", 2:\"Two\"}\ndict1[2] = \"One\"\nprint(dict1)",
+      "options": [
+        "A. No Output",
+        "B. {1: One, 2: Two}",
+        "C. {1:\"One\", 2:\"One\"}",
+        "D. {1: \"One\", 1: \"One\"}"
+      ],
+      "correct_answer": "C",
+      "explanation": "Dictionaries are made of key-value pairs. The value at the second position is changed from Two to One."
+    },
+    {
+      "question": "What will the output be after running the following code?\nnums = [1, 2, 3, 4, 5, 6, 7]\nprint(nums[::-1])",
+      "options": [
+        "A. [1, 2, 3, 4, 5, 6]",
+        "B. [7, 6, 5, 4, 3, 2, 1]",
+        "C. [0, 1, 2, 3, 4, 5, 6]",
+        "D. [7, 1, 2, 3, 4, 5, 6]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The answer is [7, 6, 5, 4, 3, 2, 1]. The symbol [:] accesses all elements in the list. [::-1] accesses all elements in the list but in reverse order."
+    },
+    {
+      "question": "What is the output of this code when 'wi' and 'fi' are entered by the user when prompted and stored in a and b, respectively?\na = input()\nb = input()\nprint(a + b * 3)",
+      "options": [
+        "A. wifiwiwifi",
+        "B. wifiwifiwifi",
+        "C. wifififi",
+        "D. wififififi"
+      ],
+      "correct_answer": "C",
+      "explanation": "Since the a+b is not in parentheses, the * operator only applies to b and hence only the \"fi\" value gets repeated."
+    },
+    {
+      "question": "What will the output be after executing the following code?\nprint(\"Hello\",\"World\",\"Python\", sep=\"#\")",
+      "options": [
+        "A. Hello#World#Python",
+        "B. error",
+        "C. #Hello#World#Python",
+        "D. HelloWorldPython#"
+      ],
+      "correct_answer": "A",
+      "explanation": "When outputting text to a console, the separator sep by default is an empty space. In this code snippet, the separator specified is a #. Hence, every word printed is separated by a #."
+    },
+    {
+      "question": "What is the output of the following code?\nprint(5//4)",
+      "options": [
+        "A. error",
+        "B. 4",
+        "C. 2",
+        "D. 1"
+      ],
+      "correct_answer": "D",
+      "explanation": "The floor division operator (//) gives out the quotient as a whole number and does not include the decimal part."
+    },
+    {
+      "question": "What is the output of the following code?\nnum = 4,\nprint(type(num))",
+      "options": [
+        "A. error",
+        "B. <class 'int'>",
+        "C. <class 'tuple'>",
+        "D. Invalid Data Type"
+      ],
+      "correct_answer": "C",
+      "explanation": "A single value with a comma is a tuple. The parentheses are not needed for representing a tuple."
+    },
+    {
+      "question": "What will the output be after running the following code?\ndef oddoreven(num):\n    if (num % 2 == 0):\n        print('even')\n    else:\n        print(\"odd\")\noddoreven(13)",
+      "options": [
+        "A. odd",
+        "B. even"
+      ],
+      "correct_answer": "A",
+      "explanation": "Since the value 13 passed to the function is not divisible by 2, the else block is executed and odd is printed."
+    },
+    {
+      "question": "What will the output be after running the following code?\ndef swap(x, y):\n    z = x;\n    x = y;\n    y = z;\nx = 5\ny = 10\nswap(x, y)\nprint(x, y)",
+      "options": [
+        "A. error",
+        "B. 5 10",
+        "C. 10 5",
+        "D. Prints nothing"
+      ],
+      "correct_answer": "B",
+      "explanation": "The answer is 5 10. The function swaps the values of x and y within its scope but does not return anything. The values of x and y remain unchanged."
+    },
+    {
+      "question": "What will the output be after running the following code?\ndef default(x, y=5):\n    print(y, x)\ndefault(1)",
+      "options": [
+        "A. Prints nothing",
+        "B. 1 5",
+        "C. error",
+        "D. 5 1"
+      ],
+      "correct_answer": "D",
+      "explanation": "The answer is 5 1. The function argument y has a default value of 5, meaning that it is an optional argument when doing the function call. In the case where a value is passed as the 2nd argument, the passed value will be used by the function, not the default one. The function call default(1) executes the function with x=1 and y=5."
+    },
+    {
+      "question": "Will the following code run without errors?\ntup1 = (1,3,5)\ntup2 = (2,4)\ntup1 = tup1+tup2\nprint(tup1)",
+      "options": [
+        "A. This code will run without errors.",
+        "B. This code will not run."
+      ],
+      "correct_answer": "A",
+      "explanation": "The tup1 + tup2 will combine to form a new tuple and reassign the new value to the variable tup1, which is legal. The final answer is (1, 3, 5, 2, 4)."
+    },
+    {
+      "question": "What is the output after executing the following code?\nfruits = [\"Apples\", \"Oranges\", \"Mangoes\"]\nfor fruit in fruits:\n    if fruit != \"Apples\":\n        print(fruit, end=\" \")",
+      "options": [
+        "A. Oranges Mangoes",
+        "B. Apple Mangoes",
+        "C. Apple Oranges",
+        "D. Apple Oranges Mangoes"
+      ],
+      "correct_answer": "A",
+      "explanation": "The element Apples in the list will be excluded by the if clause, hence printing only Oranges and Mangoes, separated by the space delimiter."
+    }
+  ],
+  "exam_2": [
+    {
+      "question": "What do you expect the following code will print given the first input is apple (stored in variable a) and the second input is banana (stored in variable b)?\na = input()\nb = input()\nx, y = b, a\nprint(x, y, sep=\":\")",
+      "options": [
+        "A. apple:banana",
+        "B. apple::banana",
+        "C. banana:apple:",
+        "D. banana::apple"
+      ],
+      "correct_answer": "D",
+      "explanation": "The inputs were swapped during the assignment. x is assigned the value stored inside b, and y is assigned the value stored inside a."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\ndef myfun(num):\n    if num >= 4:\n        return num\n    else:\n        return myfun(1) * myfun(2)\nprint(myfun(4))",
+      "options": [
+        "A. 0",
+        "B. 4",
+        "C. 2",
+        "D. 1"
+      ],
+      "correct_answer": "B",
+      "explanation": "The if clause inside myfun will evaluate to true since the value passed to the function is >= 4. The if block will then be executed, and the value of 4 will be returned."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nlst = [\"apples\",\"bananas\", \"\"]\nlst.remove(\"apples\")\nprint(lst)",
+      "options": [
+        "A. ['bananas', '']",
+        "B. ['bananas']",
+        "C. ['apples']",
+        "D. ['apples', 'bananas', '']"
+      ],
+      "correct_answer": "A",
+      "explanation": "The element 'apples' will be removed from the list, and will be replaced by empty element at its position."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nnums = [1, 2, 3, 4, 5, 6, 7]\nprint(nums[::-1])",
+      "options": [
+        "A. [7, 6, 5, 4, 3, 2, 1]",
+        "B. [1, 2, 3, 4, 5, 6, 7]",
+        "C. [1, 2, 3, 4, 5, 6]",
+        "D. [2, 3, 4, 5, 6, 7]"
+      ],
+      "correct_answer": "A",
+      "explanation": "The answer is [7, 6, 5, 4, 3, 2, 1]. The symbol [:] accesses all elements in the list. [::-1] accesses all elements in the list but in reverse order."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\na = 0b1011\nb = 0b1001\nprint(bin(a ^ b))",
+      "options": [
+        "A. 0b01",
+        "B. 0b11",
+        "C. 0b10",
+        "D. 10"
+      ],
+      "correct_answer": "C",
+      "explanation": "The XOR (^) evaluates to 1 if either of the bits are 1. If both bits are 0 or both bits are 1, it returns 0. We represent binary numbers with prefix of 0b."
+    },
+    {
+      "question": "What is the output of the following program?\nx = 0\nfor i in range(10):\n    for j in range(-1, -10, -1):\n        x += 1\nprint(x)",
+      "options": [
+        "A. 1",
+        "B. 9",
+        "C. 10",
+        "D. 90"
+      ],
+      "correct_answer": "D",
+      "explanation": "The answer is 90. The inner loop iterates 9 times and the outer loop iterates 10 times for every iteration of the outer loop. So the answer is 9*10=90."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nlst1 = [1, 4, 8, 16]\nlst2 = [4, 16, 8, 1]\nprint(lst1 == lst2)",
+      "options": [
+        "A. Not equal",
+        "B. Equal",
+        "C. False",
+        "D. True"
+      ],
+      "correct_answer": "C",
+      "explanation": "Elements at each position in each list are compared in order when using the ==. In this example, the elements differ."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nprint(9 % 2 ** 4)",
+      "options": [
+        "A. 4",
+        "B. error",
+        "C. 1",
+        "D. 9"
+      ],
+      "correct_answer": "D",
+      "explanation": "Exponentiation has higher precedence over modulus operator, hence the above is evaluated 2 ** 4 = 16, then 9 % 16 = 9."
+    },
+    {
+      "question": "What is the output of the following snippet of code:\ndef func(num):\n    while num > 0:\n        num = num - 1\nnum=3\nfunc(num)",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. Nothing is printed",
+        "D. 0"
+      ],
+      "correct_answer": "C",
+      "explanation": "The function does not return anything."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nif 1 == 1.0:\n    print(\"Values are the same\")\nelse:\n    print(\"Values are different\")",
+      "options": [
+        "A. Values are the same",
+        "B. Values are different",
+        "C. true",
+        "D. false"
+      ],
+      "correct_answer": "A",
+      "explanation": "The value of the numbers are the same even though they are of different types (integer vs float)."
+    },
+    {
+      "question": "What do you expect the following code to print:\nnums = [1, 2, 3, 4]\nnums.append(5)\nprint(nums)",
+      "options": [
+        "A. [5, 4, 3, 2, 1]",
+        "B. [1, 2, 3, 4, 5]",
+        "C. [1, 2, 3, 4]",
+        "D. [5, 1, 2, 3, 4]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The append() method inserts the given element at the end of the list, hence the value of 5 is added to the end of the list."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nx = 100\ndef glob():\n    global x\n    x = 20\nglob()\nprint(x)",
+      "options": [
+        "A. 100",
+        "B. 20",
+        "C. error",
+        "D. x not defined"
+      ],
+      "correct_answer": "B",
+      "explanation": "The variable x is a global variable, which means it can be accessed and manipulated from inside a function without re-defining it in the function scope. Hence, the x takes a new value after the glob function is executed, and is accessed and printed from outside the function scope."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nnums = [1, 2, 3]\nfor i in range(len(nums)):\n    nums.insert(i,i+1)\nprint(nums)",
+      "options": [
+        "A. [1, 1, 2, 2, 3, 3]",
+        "B. [1, 2, 3, 1, 2, 3]",
+        "C. [1, 2, 3, 3, 2, 1]",
+        "D. [1, 2, 3]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The loop iterates over the length of the list (3). The insert() method is used to add the values 1, 2, and 3 at positions 0, 1, and 2 respectively, moving up the existing list elements' positions."
+    },
+    {
+      "question": "What will the output be after executing the following code snippet?\ni = 0\nwhile i > 3:\n    i+=1\n    print(\"Yes\")\nelse:\n    i -=1\n    print(\"No\")",
+      "options": [
+        "A. error",
+        "B. Yes",
+        "C. No",
+        "D. 0"
+      ],
+      "correct_answer": "C",
+      "explanation": "The while condition evaluates to false as i is not greater than 3, hence the else block is executed, and No is printed. In this specific example, the increments and decrements do not make any difference in the result."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\ns1=\"Hello Prof Karamagi\"\nprint(s1.capitalize())",
+      "options": [
+        "A. hello prof karamagi",
+        "B. HelloProfKaramagi",
+        "C. Hello prof karamagi",
+        "D. Hello Prof Karamagi"
+      ],
+      "correct_answer": "C",
+      "explanation": "The capitalize() function capitalizes the first letter of the first word."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nt1 = (1, 2, 3)\nt2 = ('apples', 'banana', 'pears')\nprint(t1 + t2)",
+      "options": [
+        "A. (1, 2, 3), ('apples', 'banana', 'pears')",
+        "B. (1, 2, 3) + ('apples', 'banana', 'pears')",
+        "C. (1, 2, 3, 'apples', 'banana', 'pears')",
+        "D. ('apples', 'banana', 'pears', 1, 2, 3)"
+      ],
+      "correct_answer": "C",
+      "explanation": "The tuples will be added together to create a new tuple in the order specified."
+    },
+    {
+      "question": "What will happen if the following snippet of code is executed?\ndef greeting(name=\"\"):\n    print(\"Hello\", name)\ngreeting()",
+      "options": [
+        "A. Hello \"\"",
+        "B. Hello \"name\"",
+        "C. Hello, name",
+        "D. Hello"
+      ],
+      "correct_answer": "D",
+      "explanation": "The greeting function expects a name argument when called. However, this argument has a default value of \"\", so it makes it optional. Calling the greeting function without an argument will not fail, and the default value will be used inside the function."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nprint(\"Robert\",\"Karamagi\", sep=\",\")",
+      "options": [
+        "A. Robert,Karamagi",
+        "B. Robert \",\"Karamagi",
+        "C. Robert Karamagi",
+        "D. RobertKaramagi"
+      ],
+      "correct_answer": "A",
+      "explanation": "The separator sep will add a comma between the positional arguments when printing them."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nmarks = 55\nif marks > 70 and marks < 80:\n    print(\"First Class\")\nelif marks > 60 and marks < 70:\n    print(\"Second Class\")\nelif marks > 50 and marks < 60:\n    print(\"Third Class\")\nelse:\n    print(\"No Class\")",
+      "options": [
+        "A. No Class",
+        "B. First Class",
+        "C. Second Class",
+        "D. Third Class"
+      ],
+      "correct_answer": "D",
+      "explanation": "The given mark falls in the third class category, so Third Class will be printed."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\ndef tripler(num):\n    def doubler(num):\n        return num * 2\n    num = doubler(num)\n    return num * 3\nprint(tripler(2))",
+      "options": [
+        "A. 64",
+        "B. 12",
+        "C. 7",
+        "D. 6"
+      ],
+      "correct_answer": "B",
+      "explanation": "Inside the tripler function, doubler function is called with 2 as an argument. The doubler doubles the number and returns the result. The returned result is then reassigned to num which is then tripled and printed out."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nprint(end='', sep='--')",
+      "options": [
+        "A. -",
+        "B. ''",
+        "C. Nothing; no newline/blankline",
+        "D. '--'"
+      ],
+      "correct_answer": "C",
+      "explanation": "The sep is redundant here as there is no input object to be printed."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nnums = [[1, 2, 3]]\ninitializer = 1\nfor i in range(1):\n    initializer *= 10\n    for j in range(1):\n        nums[i][j] *= initializer\nprint(nums)",
+      "options": [
+        "A. [[10, 2, 3]]",
+        "B. [[1, 2, 3]]",
+        "C. [[10, 1, 2, 3]]",
+        "D. [[10]]"
+      ],
+      "correct_answer": "A",
+      "explanation": "The variable nums is a two-dimensional list. The for loop will iterate for a fixed number of times in range(1). The loop is executed only once (when the value is 0). Inside the loop, the new value of the initializer is set to 10, as it was multiplied by 10. The nums[i][j] is nothing but nums[0][0], which is set to 10, the new value of the initializer."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nval = 5\nprint(\"less than 10\") if val < 10 else print(\"greater than 10\")",
+      "options": [
+        "A. not valid",
+        "B. greater than 10",
+        "C. less than 10",
+        "D. syntax error"
+      ],
+      "correct_answer": "C",
+      "explanation": "This way of expressing a conditional statement is known as \"short-hand-if-else\". This method is employed if both statements have only one line to be executed."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nd = {'one':2,'two':2}\nd['one'] = 1\nprint(d)",
+      "options": [
+        "A. {'one': 0, 'two': 1}",
+        "B. {'one': 0, 'two': 2}",
+        "C. {'one': 1, 'two': 2}",
+        "D. {'one': 1, 'two': 0}"
+      ],
+      "correct_answer": "C",
+      "explanation": "Dictionaries are made of key-value pairs. The value for the key 'one' gets updated to 1."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nprint(\"Python\"*2, sep=',')",
+      "options": [
+        "A. Python,Python",
+        "B. Python','Python",
+        "C. PythonPython",
+        "D. Python,*2"
+      ],
+      "correct_answer": "C",
+      "explanation": "The separator is used when multiple arguments are passed to the print function. Here we only have one argument (same string is duplicated and treated as one argument)."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\ndef myprint(*val):\n    print(val)\nmyprint(\"Peter\",\"Piper\",\"Pickled\",\"Pepper\")",
+      "options": [
+        "A. error",
+        "B. ('Peter', 'Piper', 'Pickled', 'Pepper')",
+        "C. ('Peter')",
+        "D. ['Peter', 'Piper', 'Pickled', 'Pepper']"
+      ],
+      "correct_answer": "B",
+      "explanation": "The *val declaration means that the function expects multiple arguments. When calling myprint function, one can pass in any number of arguments. Arguments will be passed to the function as a tuple and printed."
+    },
+    {
+      "question": "What do you expect to be output to the console?\nif not(True):\n    print(\"Hello, World!\")\nelse:\n    print(\"Python is Awesome!\")",
+      "options": [
+        "A. false",
+        "B. true",
+        "C. Python is Awesome!",
+        "D. Hello, World!"
+      ],
+      "correct_answer": "C",
+      "explanation": "The if clause evaluates to false, hence the else block is executed and Python is Awesome! is printed out."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\nprint(10/5)",
+      "options": [
+        "A. error",
+        "B. 2",
+        "C. 2.0",
+        "D. 5"
+      ],
+      "correct_answer": "C",
+      "explanation": "The division using the / operator returns a float result."
+    },
+    {
+      "question": "What do you expect the following code snippet to print out:\ntupl = tuple('Python World!')\nprint(tupl[:-7])",
+      "options": [
+        "A. ('P', 'y', 't', 'h', 'o', 'n')",
+        "B. ('W', 'o', 'r', 'l', 'd', '!')",
+        "C. ('n', 'o', 'h', 't', 'y', 'P')",
+        "D. [P, y, t, h, o, n]"
+      ],
+      "correct_answer": "A",
+      "explanation": "The elements in a tuple can be accessed using their positions (indices). Here, we are accessing the elements from the beginning of the tuple till -7th position. When we start counting from the end of the tuple, the -7th is the character 'n', hence we retrieve characters from 'P' till 'n'."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\ndef fun(a=3, b=2):\n    return b ** a\nprint(fun(2))",
+      "options": [
+        "A. 6",
+        "B. 4",
+        "C. 9",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The function expects two values. However, if not provided, the default values 3 and 2 will be used, for a and b, respectively. Note that the function calculates and returns b to the power of a. When calling the function with one value, we are setting and using the positional argument a=2 while the value b is defaulted to 2. The result is 2**2 = 4."
+    }
+  ],
+  "exam_3": [
+    {
+      "question": "What will be the output after running the following code?\ndef func1():\n    print(\"func1\")\ndef func2():\n    print(\"func3\")\ndef func3():\n    print(\"func3\")\nfunc3()\nfunc2()\nfunc1()",
+      "options": [
+        "A. func1\\nfunc3\\nfunc3",
+        "B. func3\\nfunc3\\nfunc1",
+        "C. func1\\nfunc2\\nfunc3",
+        "D. func3\\nfunc2\\nfunc1"
+      ],
+      "correct_answer": "B",
+      "explanation": "Here we are looking at nested functions. The function func1 will call the second function func2, which in turn calls the third function func3."
+    },
+    {
+      "question": "What will be the output after running the following code?\nnums = [1, 2, 3, 4, 5, 6, 7]\nprint(nums[::-5])",
+      "options": [
+        "A. [7, 2]",
+        "B. [7, 6, 5, 4, 3, 2]",
+        "C. [7, 3]",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "The data from the list is accessed in reverse and includes every 5th element starting from the back of the list. Other examples: print(nums[::-2]) will print [7, 5, 3, 1], print(nums[::-3]) will print [7, 4, 1]."
+    },
+    {
+      "question": "What will be the output after running the following code?\nfor i in range(10,12,2):\n    if i % 2 != 1:\n        print(\"No\")\n    else:\n        print(\"Yes\")",
+      "options": [
+        "A. Yes",
+        "B. True",
+        "C. error",
+        "D. No"
+      ],
+      "correct_answer": "D",
+      "explanation": "The range function generates a series of numbers within a given range, in this case between 10 and 12, with a step of 2. In the first iteration, i is equal to 10, so 10 % 2 != 1 evaluates to True, hence the program prints No."
+    },
+    {
+      "question": "What will be the output when the following program is run?\ntupl = 5,4,\"Earth\"\nprint(list(tupl))",
+      "options": [
+        "A. 5,4,'Earth'",
+        "B. [5,4]",
+        "C. [5, 4, 'Earth']",
+        "D. {5,4,'Earth'}"
+      ],
+      "correct_answer": "C",
+      "explanation": "The list() function will convert the tuple 5,4,\"Earth\" into a list object."
+    },
+    {
+      "question": "What is the output of the following code:\ndef fun(*val):\n    print(type(val))\nlst=[1,2,3,4,5]\nnumber = 400\nfun(lst,number)",
+      "options": [
+        "A. <class 'tuple'>",
+        "B. <class 'list'><class 'int'>",
+        "C. <class 'list'>",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The *val declaration means that the function expects multiple arguments. When calling the function, one can pass in any number of arguments. Arguments will be passed to the function as a tuple and printed."
+    },
+    {
+      "question": "What will the output be after executing this code?\nx = []\ny = \"\"\nz = -1\nprint(bool(x),bool(y),bool(z))",
+      "options": [
+        "A. True True False",
+        "B. False False True",
+        "C. False True False",
+        "D. False False False"
+      ],
+      "correct_answer": "B",
+      "explanation": "When bool() is provided an empty list, an empty string or the value 0 as an argument, it returns False. The expression will evaluate to True when bool() is given any other value, including negative numbers."
+    },
+    {
+      "question": "What is the output of the following print statement?\np = 10\nq = 10\nprint(p is q)",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. SyntaxError",
+        "D. 10"
+      ],
+      "correct_answer": "B",
+      "explanation": "The is operator is an identity operator, it checks whether both the operands refer to the same object or not. The p and q have equal values, stored in the same memory location, hence p and q are same. You can use id() function to check if the variables are same."
+    },
+    {
+      "question": "What is the output when the following code is executed:\nvowels = [\"a\", \"e\", \"i\", \"o\", \"u\"]\nall = list(range(-2)) + vowels\nprint(all)",
+      "options": [
+        "A. ['o', 'u']",
+        "B. ['a', 'e', 'i']",
+        "C. ['a', 'e', 'i', 'o', 'u', 'a', 'e', 'i', 'o', 'u']",
+        "D. ['a', 'e', 'i', 'o', 'u']"
+      ],
+      "correct_answer": "D",
+      "explanation": "The range(-2) does not generate any numbers. Hence, all is assigned the list of vowels, and printed."
+    },
+    {
+      "question": "What will be the output after running the following code?\nval = ['Python', 'Tuple']\nval_t = tuple(val)\nval_t.pop()\nprint(val_t)",
+      "options": [
+        "A. AttributeError",
+        "B. ['Tuple']",
+        "C. []",
+        "D. ['Python']"
+      ],
+      "correct_answer": "A",
+      "explanation": "This code will produce an error, since tuples are immutable and cannot be changed once created. The pop() method cannot be used on tuples."
+    },
+    {
+      "question": "What do we need to change in order to fix the following code:\nstr = \"Peter \"Piper\" Picked A Peck Of Picked \"Pepper\"\"\nprint(str)",
+      "options": [
+        "A. error as the variable name str is invalid",
+        "B. None of the above",
+        "C. Wrap the whole sentence in single quotes and leave Piper and Pepper in double quotes as is",
+        "D. Escape the quotes around Piper and Pepper words using the \\ character"
+      ],
+      "correct_answer": "D",
+      "explanation": "Using double quotes in strings is tricky, as it is required as part of syntax to print the strings by surrounding them in double quotes. The two ways to fix the code are: str = \"Peter \\\"Piper\\\" Picked A Peck Of Picked \\\"Pepper\\\"\" or str = 'Peter \"Piper\" Picked A Peck Of Picked \"Pepper\"'"
+    },
+    {
+      "question": "What would the following program print to the console when user inputs 3 and 'Python' to be stored in the a and b variables respectively?\na = int(input())\nb = input()\nprint(a*b)",
+      "options": [
+        "A. \"Python Python Python\"",
+        "B. Python",
+        "C. PythonPythonPython",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "C",
+      "explanation": "When you multiply a string by an integer, a new string is returned. This new string is the original string, repeated X number of times by which it was multiplied."
+    },
+    {
+      "question": "What do you expect the following code to produce?\ngreeting = \"Good Morning\"\nfor ch in greeting:\n    if ch == 'o':\n        break\n    print(ch)\nelse:\n    print(\"Good Night\")",
+      "options": [
+        "A. G",
+        "B. Good Night",
+        "C. Good Morning",
+        "D. Go"
+      ],
+      "correct_answer": "A",
+      "explanation": "In the first iteration, the program prints the first character, G. However in the second iteration, the loop is exited. This is because the program was instructed to break out of the loop as soon as it encounters the character 'o'. Hence, nothing is printed after the first iteration."
+    },
+    {
+      "question": "What will be the output after running the following code?\ntuple_one = (1, 2, 3)\ntuple_two = (\"Apples\", \"Bananas\")\ntuple_three = (tuple_one + tuple_two)\nprint(tuple_three)",
+      "options": [
+        "A. (1, 2, 3, 'Apples', 'Bananas')",
+        "B. SyntaxError",
+        "C. (1, 2, 3)('Apples', 'Bananas')",
+        "D. ('Apples', 'Bananas', 1, 2, 3)"
+      ],
+      "correct_answer": "A",
+      "explanation": "Adding two tuples together will produce a new tuple, which is a combination of the original tuples."
+    },
+    {
+      "question": "Given x and y are two binary numbers, what would the AND (&) operator on these numbers yield?\nx = 0b101\ny = 0b110\nprint(bin(x & y))",
+      "options": [
+        "A. 0b110",
+        "B. 0b101",
+        "C. 0b001",
+        "D. 0b100"
+      ],
+      "correct_answer": "D",
+      "explanation": "An AND operator evaluates to 1 if both bits are 1, otherwise it evaluates to 0. That is, 1 and 1 evaluate to 1, but 0 for all other three combinations: 1 AND 0, 0 AND 1 or 0 AND 0."
+    },
+    {
+      "question": "What do you expect the following print statement to produce?\nstr = \"Betty Bought A Bit Of Bitter Butter\"\nprint('Butter' in str)",
+      "options": [
+        "A. False",
+        "B. Butter",
+        "C. \"Butter\"",
+        "D. True"
+      ],
+      "correct_answer": "D",
+      "explanation": "The in operator is a membership operator. It checks if the given value exists in a sequence such as strings, lists, or tuples. In this case, 'Butter' is found in str, printing True."
+    },
+    {
+      "question": "What will be the output after running the following code?\nif not(True):\n    print(\"hi\")\nelse:\n    print(\"bye\")",
+      "options": [
+        "A. False",
+        "B. error",
+        "C. hi",
+        "D. bye"
+      ],
+      "correct_answer": "C",
+      "explanation": "The correct answer is bye. Since the if condition evaluates to False, the first block will be ignored and the else block will be executed."
+    },
+    {
+      "question": "What will the output be after executing this code?\nh = {'blue': 1, 'red': 2, 'yellow': 3}\nwhile len(h) > 2:\n    print(h)",
+      "options": [
+        "A. error",
+        "B. The program will infinitely print {'blue': 1, 'red': 2, 'yellow': 3}",
+        "C. {'blue': 1, 'red': 2, 'yellow': 3}",
+        "D. Nothing is printed"
+      ],
+      "correct_answer": "B",
+      "explanation": "The length of h is 3, which is greater than 2. The expression len(h) > 2 will always evaluate to True, so the While loop will run infinitely."
+    },
+    {
+      "question": "What do you expect the following code to print out:\nprint(5 % 4 ** 2 // 2)",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 5",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The ** operator has higher precedence over %, hence 4 ** 2 will be evaluated first. The result of the first calculation is 16. The 5 % 16 // 2 will be evaluated from left to right, so 5 % 16 yields 5, and 5 // 2 results in the final answer 2."
+    },
+    {
+      "question": "What will be the output when the following program is run?\nprint(\"Hello\",\"World\", end=\" \")\nprint(\"Python\")",
+      "options": [
+        "A. Hello World Python",
+        "B. Hello World",
+        "C. HelloWorld Python",
+        "D. HelloWorldPython"
+      ],
+      "correct_answer": "A",
+      "explanation": "By default python's print() function ends with a newline. However, we asked the program to end a print statement with a \" \" instead of a new line. This means that the next print statement will be printed on the same line, delimited by a space."
+    },
+    {
+      "question": "What will be the output after running the following code?\na = 1\nb = 1\nwhile a < 2:\n    while b < 2:\n        print(a, \":\", b)\n        b += 1\n    a += 1",
+      "options": [
+        "A. 1 : 1",
+        "B. 1 : 2",
+        "C. 2 : 2",
+        "D. 2 : 1"
+      ],
+      "correct_answer": "A",
+      "explanation": "Both while loops will iterate only once. After incrementing a and b by 1 each, the conditions a < 2 and b < 2 will evaluate to False and the program will exit the loops."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef func(x,y):\n    return x+y\nprint(func(9))",
+      "options": [
+        "A. 9",
+        "B. 9+y",
+        "C. 0",
+        "D. error"
+      ],
+      "correct_answer": "D",
+      "explanation": "The func() is missing 1 required positional argument, y. In the function call, only one argument was provided."
+    },
+    {
+      "question": "What will the output be after executing the following code?\nfruits = [\"apples\",\"bananas\"]\nfor i in range(1,2):\n    for fruit in fruits:\n        print(i, fruit)",
+      "options": [
+        "A. apples\\nbananas",
+        "B. error",
+        "C. 1 apples\\n1 bananas",
+        "D. 1 apples\\n2 bananas"
+      ],
+      "correct_answer": "C",
+      "explanation": "The outer for loop will iterate only once (it starts from 1 and goes up till but not including 2). In this first iteration of the outer for loop, i will take the value of 1. The inner for loop iterates over the fruits list. At every iteration of the inner for loop, the value of i and the list element fruit are printed on the same line."
+    },
+    {
+      "question": "What is the output of the following print statement:\ngreeting = \"Knowledge Is Power\"\nprint(greeting[::])",
+      "options": [
+        "A. Knowledge Is Power",
+        "B. KnowledgeIsPower",
+        "C. error",
+        "D. \"Knowledge Is Power\""
+      ],
+      "correct_answer": "A",
+      "explanation": "The start and end position indices default to beginning and the end of the string, respectively, and the step defaults to 1, hence the whole string is printed."
+    },
+    {
+      "question": "What will be the output after running the following code?\nlanguages = {'lang1': {1: 'Python'}, 'lang2': {2: 'Java'}}\nprint(languages['lang1'][1])",
+      "options": [
+        "A. error",
+        "B. Java",
+        "C. Python",
+        "D. 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "languages represents a dictionary of dictionaries. The dict['lang1'] returns the value of the key lang1, which is a dictionary, and dict['lang1'][1] returns the first value in the retrieved sub dictionary {1: 'Python'}, which is Python."
+    },
+    {
+      "question": "What will the output be when the following code is executed?\ndef func(val1=2, val2=4):\n    print(val1 + val2)\nfunc(val2=3)",
+      "options": [
+        "A. Invalid input",
+        "B. 5",
+        "C. 6",
+        "D. 7"
+      ],
+      "correct_answer": "B",
+      "explanation": "val1 takes the default value of 2, while the value of val2 is provided as an argument during the function call. 2 and 3 are added together in func, resulting in 5."
+    },
+    {
+      "question": "What will be the output after running the following code?\nnumbers = dict([('first', 3),('second', 1),('third', 2)])\nprint(numbers.pop('second'))",
+      "options": [
+        "A. 1",
+        "B. [('first', 3),('third', 2)]",
+        "C. [('first', 3),(1),('third', 2)]",
+        "D. second"
+      ],
+      "correct_answer": "A",
+      "explanation": "The pop() method was passed 'second' as an argument. Hence, it will fetch the value associated with the key second, which is 1."
+    },
+    {
+      "question": "What will the output be after running the following code snippet?\na = 'Python'\ni = 0\nwhile i < len(a):\n    i += 1\nprint(i)",
+      "options": [
+        "A. 0,1,2,3,4,5",
+        "B. 6",
+        "C. 1,2,3,4,5,6",
+        "D. 5"
+      ],
+      "correct_answer": "B",
+      "explanation": "The while loop will iterate as long as the variable i is less than 6, the length of the string 'Python'. For every iteration it is incrementing the i value, hence it prints 6."
+    },
+    {
+      "question": "What is the output of the following code:\ndef func(x):\n    x = [1,2,3]\n    return x\nx = [4,5,6,7]\ny = func(x)\nprint(x, y)",
+      "options": [
+        "A. [1, 2, 3][1, 2, 3]",
+        "B. error",
+        "C. [4, 5, 6, 7] [1, 2, 3]",
+        "D. [1, 2, 3][4, 5, 6, 7]"
+      ],
+      "correct_answer": "C",
+      "explanation": "The func() assigns the value [1, 2, 3] to x and returns it, which is captured by y after the function call. The variable x outside the function scope is unmodified, and keeps the value [4,5,6,7]. Hence when printing x and y, we obtain the original value of x [4,5,6,7] and the value of y [1, 2, 3]."
+    },
+    {
+      "question": "What is the output of the following code:\ndef area_square(side):\n    return side ** 2\nprint(area_square(10))",
+      "options": [
+        "A. 40",
+        "B. 100",
+        "C. 20",
+        "D. 200"
+      ],
+      "correct_answer": "B",
+      "explanation": "The area of a square is side raised to the power of 2. The function area_square takes side as an argument, and computes side**2. ** is the power operator in Python, hence 10 ** 2 = 100."
+    },
+    {
+      "question": "What is the output of the following code:\nlst = [1, 2] * 5\nprint(len(lst))",
+      "options": [
+        "A. 10",
+        "B. error",
+        "C. 9",
+        "D. 5"
+      ],
+      "correct_answer": "A",
+      "explanation": "The list contains two elements, and when multiplied by 5, we are repeating the same elements 5 times. Therefore the length of the new list is 10."
+    }
+  ],
+  "exam_4": [
+    {
+      "question": "What will be the output after running the following code?\ns = 0\nfor i in range(1, 10):\n    s = s + i\nprint(s)",
+      "options": [
+        "A. 45",
+        "B. 10",
+        "C. 1",
+        "D. 55"
+      ],
+      "correct_answer": "A",
+      "explanation": "The answer is 45 since the sum of numbers in the range range(1,10) amounts to 45. (1 + 2 + 3 + ... + 9 = 45)"
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef func(mylist):\n    mylist[3]=\"strawberries\"\nlst = [\"bananas\",\"apples\",\"pears\",\"peas\"]\nfunc(lst)\nprint(lst)",
+      "options": [
+        "A. ['bananas', 'apples', 'strawberries', 'peas']",
+        "B. ['bananas', 'apples', 'pears', 'strawberries']",
+        "C. ['bananas', 'apples', 'strawberries']",
+        "D. ['strawberries', 'strawberries', 'strawberries']"
+      ],
+      "correct_answer": "D",
+      "explanation": "The list is passed to the function, which modifies the list by changing the element at position 3 to strawberries instead of peas."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef func(x, y=6):\n    return x ** 3\nprint(func(2))",
+      "options": [
+        "A. 8",
+        "B. 27",
+        "C. 216",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The default argument (y) is not used in the function, the function returns the cube of the given non-default argument (x). In this case func() returns 2 ^ 3 = 8."
+    },
+    {
+      "question": "What will be the output after running the following code?\nfor i in range(1):\n    for j in range(1):\n        print(i,j)",
+      "options": [
+        "A. 1 1",
+        "B. error",
+        "C. 0 0",
+        "D. 0 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "The outer for loop will iterate once, where i takes the value of 0. The same is true for the inner for loop, where j takes the value of 0. Hence the print statement print(i, j) produces 0 0."
+    },
+    {
+      "question": "What does the following code do:\nprint(1 ** 4 // 2)",
+      "options": [
+        "A. 2.0",
+        "B. 0.5",
+        "C. 0",
+        "D. 2"
+      ],
+      "correct_answer": "C",
+      "explanation": "1**4 gets evaluated first which yields 1. The expression 1 // 2 is then evaluated. The floor division operator (//) gives out the quotient as a whole number and does not include the decimal part. Therefore 0 is the final result of the calculation."
+    },
+    {
+      "question": "What will be the output after running the following code?\nx = 2\ny = 1.0\nprint(x+y)",
+      "options": [
+        "A. 3.0",
+        "B. 3",
+        "C. TypeError",
+        "D. 21.0"
+      ],
+      "correct_answer": "A",
+      "explanation": "When adding a float and an int, the data type of the resulting variable will be a float."
+    },
+    {
+      "question": "What will be the output after running the following code?\nval = 8\nwhile val > 0:\n    val = val - 2\n    if val <= 5:\n        print(val, end=\"\")\n        break\nprint('hi')",
+      "options": [
+        "A. 8hi",
+        "B. 2hi",
+        "C. hi",
+        "D. 4hi"
+      ],
+      "correct_answer": "D",
+      "explanation": "The answer is \"4hi\" because the break statement forces the program to exit the loop as soon as val is less than or equal to 5. In this example, val is decremented by 2 at every iteration, going from 8 to 6 to 4, causing the loop to break. The value 4 will be printed, the program will exit the loop and prints \"hi\"."
+    },
+    {
+      "question": "Mark the correct sentences about the break statement in a for loop (check all that apply):",
+      "options": [
+        "A. Break statement alters the flow of the loop",
+        "B. Break will terminate the current iteration but will resume with the next iteration",
+        "C. Break will terminate the entire loop",
+        "D. Break statement in an inner loop will terminate both inner and outer loop"
+      ],
+      "correct_answer": "A",
+      "explanation": "Break statement alters the flow of the loop and will terminate the entire loop. B is incorrect as break terminates the loop entirely. D is incorrect as the break statement inside the inner loop exits inner loop only and does not affect the outer loop, which will continue."
+    },
+    {
+      "question": "What will be the output after running the following code?\na = 'python'\ni = 0\nwhile i < len(a):\n    i += 1\n    pass\nprint('Value of i :', i)",
+      "options": [
+        "A. Value of i : i",
+        "B. Value of i : 6",
+        "C. 6",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "The answer is 6 because we use the pass statement to write empty loops. Pass is also used for empty control statements, functions and classes. Hence the pass statement executes all the statements and the answer is 6."
+    },
+    {
+      "question": "What will be the output after running the following code?\np = 0b1100\nq = 0b1101\nprint(bin(p | q))",
+      "options": [
+        "A. 0b1110",
+        "B. 0b1111",
+        "C. 0b1101",
+        "D. 0b1100"
+      ],
+      "correct_answer": "C",
+      "explanation": "The | (OR) operator produces 0 when both bits are 0, else produces 1."
+    },
+    {
+      "question": "What will be the output after running the following code?\na = [\"Monday\", \"Wednesday\", \"Thursday\"]\na.insert(1,\"Tuesday\")\na.append(\"Friday\")\nprint(a)",
+      "options": [
+        "A. [\"Tuesday\", \"Monday\", \"Wednesday\", \"Thursday\", \"Friday\"]",
+        "B. [\"Monday\", \"Tuesday\", \"Wednesday\", \"Thursday\", \"Friday\"]",
+        "C. [\"Monday\", \"Wednesday\", \"Thursday\"]",
+        "D. [\"Tuesday\",\"Friday\", \"Monday\", \"Wednesday\", \"Thursday\"]"
+      ],
+      "correct_answer": "C",
+      "explanation": "The insert() method takes two values: an index and a value. It then inserts the value in the list at the specified position. The append() method will add the element at the end of the list."
+    },
+    {
+      "question": "What is the output of the code below:\nx = 30\ndef change_me():\n    global x\n    x += 30\n    print(30 + x)\nchange_me()\nprint(x)",
+      "options": [
+        "A. 60\\n90",
+        "B. 90\\n60",
+        "C. 90",
+        "D. 60"
+      ],
+      "correct_answer": "C",
+      "explanation": "When we use the global keyword, the scope of the variable becomes accessible from everywhere in the program. The value of x is changed in the function by adding 30 to it. The new value of x is now 60. The print function does not modify x, it simply prints the result of the calculation 30 + 60 = 90. However, outside the function, x takes the new modified value of 60."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef fun(data, *num):\n    print(data)\nfun(\"Earth\", 2, True, \"Jupiter\")",
+      "options": [
+        "A. Earth",
+        "B. Earth Jupiter",
+        "C. 2",
+        "D. 2 True"
+      ],
+      "correct_answer": "D",
+      "explanation": "The function is expecting at least one positional argument and the rest as multiple-arguments. In this case, \"Earth\" is passed in as the positional argument, so it is copied to the \"data\" variable while rest of the arguments provided are copied to num. The function only prints what is stored in data."
+    },
+    {
+      "question": "What will be the output after the following code is executed?\nprint(\"Hello\",\"World\",sep=None)",
+      "options": [
+        "A. Hello World",
+        "B. HelloWorld",
+        "C. HelloNoneWorld",
+        "D. Hello,World"
+      ],
+      "correct_answer": "D",
+      "explanation": "The sep=None behaves exactly as the default separator, which is the space."
+    },
+    {
+      "question": "What will be the output after running the following code?\ntupl1 = (-1, 0, 1)\ntupl2 = ('bananas')\ntupl3 = (tupl1, tupl2)\nprint(tupl3)",
+      "options": [
+        "A. ((-1, 0, 1), 'bananas')",
+        "B. (-1, 0, 1, 'bananas')",
+        "C. (-1, 0, 1)('bananas')",
+        "D. ('bananas', (-1, 0, 1))"
+      ],
+      "correct_answer": "D",
+      "explanation": "The tupl3 was created using two tuples, however we did not use the concatenation operator. Instead, tupl1 and tupl2 were enclosed in a tuple (tupl1, tupl2). This creates a nested tuple."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef fun(x=5,y):\n    return x/y\nprint(fun(2))",
+      "options": [
+        "A. 2",
+        "B. 0.4",
+        "C. SyntaxError",
+        "D. 2.5"
+      ],
+      "correct_answer": "C",
+      "explanation": "The non-default argument should be preceded by the default argument, otherwise the function will throw an error. Correct syntax: def fun(x,y=5):"
+    },
+    {
+      "question": "What will be the output after running the following code?\ntemp = \"True\"\nwhile not temp:\n    print(\"Temp\")\nelse:\n    print(\"Fixed\")",
+      "options": [
+        "A. Fixed",
+        "B. Temp",
+        "C. error",
+        "D. True"
+      ],
+      "correct_answer": "A",
+      "explanation": "The while loop's condition of \"not True\" evaluates to False, hence the first block is ignored and the else block gets executed."
+    },
+    {
+      "question": "What is the output of this code when 'Robert' and 13 are entered by the user and stored in variables name and age, respectively?\nname = input()\nage = int(input())\nprint(name, type(age))",
+      "options": [
+        "A. Robert <class 'int'>",
+        "B. Robert 13(int)",
+        "C. Robert 13",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "D",
+      "explanation": "The first text input Robert is stored in the variable name, and 13 is stored in the variable age cast as an integer via the int() method. When printing, we print the name and the datatype of age, which is int."
+    },
+    {
+      "question": "What will be the output after running the following code?\nfor i in range(3):\n    print(i, end=\" \")\nprint(i)",
+      "options": [
+        "A. 0 1 2",
+        "B. 1 2 3",
+        "C. 0 1 2 2",
+        "D. 0 1 2 3"
+      ],
+      "correct_answer": "D",
+      "explanation": "The range() function generates numbers between 0 and 3 (i.e.: 0,1,2). In the for loop, the elements 0, 1 and 2 will be printed, separated by a space. When the loop is exited, the last element in the range is captured in i and printed."
+    },
+    {
+      "question": "What will be the output after the following code is executed?\ndef func(num):\n    if num % 2 == 0:\n        return True\n    else:\n        return False\nx = func(2)\nprint(not x)",
+      "options": [
+        "A. not True",
+        "B. False",
+        "C. not False",
+        "D. True"
+      ],
+      "correct_answer": "C",
+      "explanation": "The function returns True since 2 % 2 == 0. However, the print statement is expected to print the negation of the returned value (not True) which is False."
+    },
+    {
+      "question": "What will be the output after running the following code?\nd = {}\nd[0] = 'Python'\nd['weekends'] = [\"Saturday\",\"Sunday\"]\nprint(d)",
+      "options": [
+        "A. ['Python', 'weekends', ['Saturday', 'Sunday']]",
+        "B. {'Python', [\"Saturday\", \"Sunday\"]}",
+        "C. IndexError",
+        "D. {0: 'Python', 'weekends': ['Saturday', 'Sunday']}"
+      ],
+      "correct_answer": "D",
+      "explanation": "We are inserting data into our dictionaries by assigning values to the keys."
+    },
+    {
+      "question": "What will be the output of the following code?\nprint()",
+      "options": [
+        "A. A blank space",
+        "B. error",
+        "C. A blank line",
+        "D. Nothing is printed"
+      ],
+      "correct_answer": "B",
+      "explanation": "An empty print() statement will print a blank line. An invisible new line character (\\n) will be introduced by default."
+    },
+    {
+      "question": "What is the output when the following program is executed?\ndata = [1, 2, \"apples\", 3.14, True]\ndel data[:2]\nprint(data)",
+      "options": [
+        "A. [3.14, True]",
+        "B. ['apples', 3.14, True]",
+        "C. [1, \"apples\", 3.14, True]",
+        "D. [1, 2, \"apples\"]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The del operator deletes the elements, in this case, from the beginning of the list until the element at position 1 (excluding 2)."
+    },
+    {
+      "question": "What do you expect the following code to produce:\nname = \"\"\nwhile name:\n    print(\"Good Morning\")\nelse:\n    print(\"Good Night\")",
+      "options": [
+        "A. error",
+        "B. Good Morning",
+        "C. Good Night",
+        "D. Good name=\"\""
+      ],
+      "correct_answer": "D",
+      "explanation": "The while loop's conditional statement evaluates to False: bool(name) returns False since bool of an empty string always evaluates to False, hence the else block is executed."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndef fun(a,b,c):\n    return a * b * c\nprint(fun(c=2,a=3,b=6))",
+      "options": [
+        "A. 36",
+        "B. 30",
+        "C. error",
+        "D. invalid input"
+      ],
+      "correct_answer": "D",
+      "explanation": "The answer is 36 because even though the arguments are jumbled, they follow the keyword values. Therefore, 2*3*6=36."
+    },
+    {
+      "question": "Is this the correct way to write the code?\nx = 1\nif (x < 3): print(\"True\")\nelse: print(\"False\")",
+      "options": [
+        "A. No, the syntax is incorrect.",
+        "B. Yes, the syntax is correct."
+      ],
+      "correct_answer": "D",
+      "explanation": "When the if or else statement contains only one line of code, it can be written in the given format so the syntax is correct."
+    },
+    {
+      "question": "What will be the output after running the following code?\ns1 = \"Hello\"\ns2 = \"hello\"\nprint(s1.lower() == s2.lower())",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. error",
+        "D. hello"
+      ],
+      "correct_answer": "B",
+      "explanation": "The lower() method returns a string where all characters are lower case. Therefore, \"Hello\" turns into \"hello\" and the two strings become equal."
+    },
+    {
+      "question": "What will be the output after running the following code?\na = [1, 2, 3]\na.append(2)\na.append(1)\nprint(a)",
+      "options": [
+        "A. [1, 2, 3, 2, 1]",
+        "B. [1, 1, 2, 2, 3]",
+        "C. [1, 2, 3, 1, 2]",
+        "D. error"
+      ],
+      "correct_answer": "C",
+      "explanation": "The append() method adds the data at the end of the list, so 2 and 1 are added in succession."
+    },
+    {
+      "question": "What will be the output after running the following code?\ndict1 = {\"John\":1234, \"Fruit\":\"Apples\"}\ndict2 = {\"Fruit\":\"Apples\", \"John\":1234}\nprint(dict1 == dict2)",
+      "options": [
+        "A. not equal",
+        "B. False",
+        "C. True",
+        "D. equal"
+      ],
+      "correct_answer": "D",
+      "explanation": "The dictionaries store data in key-value format, hence the comparison between two dictionaries is on the basis of key value pairs having the same positions, and not solely on the values."
+    },
+    {
+      "question": "What will be the output after running the following code?\ntupl = ('Python','World') * 2\nprint(tupl)",
+      "options": [
+        "A. ('Python', 'World', 'Python', 'World')",
+        "B. error",
+        "C. ('Python', 'World')('Python', 'World')",
+        "D. ('Python', 'World', 2)"
+      ],
+      "correct_answer": "B",
+      "explanation": "The tuple when multiplied by an integer produces a new tuple with the same elements, multiplied X number of times (in this example, twice)."
+    }
+  ],
+  "exam_5": [
+    {
+      "question": "Which of the following statements is incorrect:",
+      "options": [
+        "A. An indentation in Python language is mandatory",
+        "B. The '#' is used as single line comments and the \"\"\" \"\"\" (triple quote) is used as multi-line comments",
+        "C. We don't need to declare the type of a variable in Python program",
+        "D. All the above"
+      ],
+      "correct_answer": "D",
+      "explanation": "Python is indentation-strict language. We can use # for single line comments or triple quotes for multiple line comments (usually called DocStrings). Python is a dynamically typed language so we don't need to declare the variable data type."
+    },
+    {
+      "question": "What will the output be when the following code is executed?\nname, phone, location = \"Robert\", 123455667, \"Dar es salaam\"\nprint(name, phone, location)",
+      "options": [
+        "A. \"Robert, 123455667, Dar es salaam \"",
+        "B. Robert 123455667 Dar es salaam",
+        "C. SyntaxError",
+        "D. Robert' 123455667 'Dar es salaam '"
+      ],
+      "correct_answer": "B",
+      "explanation": "Multiple variables can be assigned values as shown in the example above. Keep in mind that we must have the same number of variables and values, otherwise we will get one of the following errors depending on the situation: TypeError: cannot unpack non-iterable int object if the number of values on the right side is less than the number of variables on the left side. ValueError: too many values to unpack if the number of values on the right side is larger than the number of variables on the left side."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\nprint(end=\"\\n\\n\\n\",sep=\":\")",
+      "options": [
+        "A. \\n:\\n:\\n",
+        "B. :\\n:\\n:",
+        "C. Three blank lines",
+        "D. error"
+      ],
+      "correct_answer": "C",
+      "explanation": "The end = \"\\n\\n\\n\" will append three newline characters (\\n) after printing out the text. Since there are no objects provided to the print() function to be printed, only the three empty lines will be printed. The sep is redundant in this code as there is no text to be printed."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\narea = 25.6\narea = int(area)\nprint(area)",
+      "options": [
+        "A. 25",
+        "B. 256",
+        "C. error",
+        "D. 25.6"
+      ],
+      "correct_answer": "A",
+      "explanation": "The int function will round down to the previous whole number, in this case 25."
+    },
+    {
+      "question": "Which of the following statements is incorrect (select all that apply):",
+      "options": [
+        "A. The bool(\"123\") will return True",
+        "B. The bool(\"\") will return True",
+        "C. The bool({}) will return False",
+        "D. The bool(-1) will return False"
+      ],
+      "correct_answer": "B",
+      "explanation": "The bool function when provided an empty string, empty object, or zero, will return False. In any other case, it will return True. bool(\"\") evaluates to False as it is an empty string and the bool(-1) evaluates True as -1 is a non-zero value. For example: print(bool(123)) # True, print(bool(\"\")) # False, print(bool({})) # False, print(bool(0)) # False, print(bool(-1)) # True"
+    },
+    {
+      "question": "What would be the output of the following code: print(2 % 5 ** 2)",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 4",
+        "D. 25"
+      ],
+      "correct_answer": "B",
+      "explanation": "The exponentiation will take precedence over modulo, hence the above expression can be simplified to 2 % 25. The remainder of the division of 25 by 2 is 2."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\np = 10\nq = 20\nr = 30\nif p > 10 and q > 20 and r > 30:\n    print(\"True\")\nelse:\n    print(\"False\")",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. SyntaxError",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The if condition will evaluate to False as since p is not less than 10, q is not greater than 20 and r is not greater than 30. Hence the else block will get executed. Note: In this example, all of the conditions in the if statement evaluate to False. However in another scenario, even if only one of them is False, the if block would not get executed."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\nval1 = 0b111\nval2 = val1 << 2\nprint(bin(val2))",
+      "options": [
+        "A. 0b00111",
+        "B. 0b11111",
+        "C. 0b11110",
+        "D. 0b11100"
+      ],
+      "correct_answer": "D",
+      "explanation": "The left shift operator shifts the bits to the left by the given number. The current 111 will be moved by 2 bits with 0's filled in, hence 11100."
+    },
+    {
+      "question": "What will be the output of the following print statements?\nlst1 = [2,4,6]\nlst2 = [2,4,6]\nprint(lst1 is lst2)\nprint(lst1 == lst2)",
+      "options": [
+        "A. False\\nTrue",
+        "B. True\\nTrue",
+        "C. False\\nFalse",
+        "D. True\\nFalse"
+      ],
+      "correct_answer": "A",
+      "explanation": "The is operator is an identity operator, it checks whether both the operands refer to the same object or not. lst1 and lst2 are two different objects (despite their content being the same). The == operator checks if the values stored in the variables are equal to each other, which is True in this case."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\nval1 = int(input())\nprint(len(val1))",
+      "options": [
+        "A. error",
+        "B. Type Error: object of type 'int' has no len()",
+        "C. 4",
+        "D. 0"
+      ],
+      "correct_answer": "B",
+      "explanation": "The len() function cannot be used on integers. It can only be used on sequences such as strings, lists, tuples."
+    },
+    {
+      "question": "What will be the output of the following print statement?\nstr = \"Hello Python!\"\nstr = str[-7:len(str)]\nprint(str)",
+      "options": [
+        "A. Hello P",
+        "B. str is a keyword so the assignment isn't valid",
+        "C. Python!",
+        "D. Hello Python!"
+      ],
+      "correct_answer": "C",
+      "explanation": "The starting position is -7 and the end position is the len(string), which is 13. Hence the string extracted is from position -7 (7th position starting from the end of the list) to position 13."
+    },
+    {
+      "question": "What is the output of the following code snippet:\nfruits = (\"Apples\", \"Oranges\", \"Bananas\")\na, b, c = fruits\nprint(b)",
+      "options": [
+        "A. Oranges",
+        "B. 'Apple', 'Oranges', 'Bananas'",
+        "C. Bananas",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The elements in a tuple can be unpacked and assigned to variables as shown here. In this example, we are declaring 3 variables, to which we are assigning the tuple. The first element will be assigned to a, the 2nd to b, and the 3rd to c. Hence the print statement prints out Oranges. Note that the number of variables must be the same the number of elements in the tuple, otherwise the Python interpreter will throw a ValueError: not enough values to unpack."
+    },
+    {
+      "question": "What will be the output of the following print statement?\ntupl1 = (1., 2., 3.)\ntupl2 = (\"Earth\", \"Mars\", \"Jupiter\")\nx = (tupl1 + tupl2)[-3]\nprint(x)",
+      "options": [
+        "A. 3",
+        "B. error",
+        "C. 1.,2.,3.",
+        "D. 'Earth'"
+      ],
+      "correct_answer": "D",
+      "explanation": "Adding two tuples will result in a new tuple with the values from both tuples combined. We then extract the element value at position -3, the third position starting from the back of the list. This element is 'Earth'."
+    },
+    {
+      "question": "Which of the following statements is correct:",
+      "options": [
+        "A. A tuple cannot be modified once created, as they are immutable by design",
+        "B. Adding tuples will produce a new tuple",
+        "C. The elements in a tuple can be accessed by using their index position",
+        "D. All of the above"
+      ],
+      "correct_answer": "D",
+      "explanation": "Tuples are immutable by design and hence the data cannot be changed once created. Adding multiple tuples together will produce a new tuple with all the elements combined. The elements can be accessed by its index."
+    },
+    {
+      "question": "What is the result of the following print statement?\ngroceries_list1 = [\"Milk\", \"Cheese\"]\ngroceries_list2 = [\"Bread\", \"Butter\"]\ngroceries_list1.extend(groceries_list2)\nprint(groceries_list1)",
+      "options": [
+        "A. ['Milk', 'Cheese']",
+        "B. ['Bread', 'Butter']",
+        "C. ['Milk', 'Cheese', 'Bread', 'Butter']",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "C",
+      "explanation": "The extend() method used on a list adds the second list to the main list, producing a super set of elements."
+    },
+    {
+      "question": "What is the result of the following print statement?\ncapitals1 = [\"London\",\"New York\",\"Rome\"]\ncapitals2 = capitals1\ncapitals2.remove(\"New York\")\nprint(capitals1)",
+      "options": [
+        "A. \"New York\"",
+        "B. ['London', 'Rome']",
+        "C. [\"London\",\"New York\",\"Rome\"]",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "B",
+      "explanation": "Both variables point to the same list values. Changing one variable changes the underlying list."
+    },
+    {
+      "question": "What would be the output of the following code when executed?\ndict = {1:\"iOS\"}\ndict[2] = 'Android'\nprint(dict)",
+      "options": [
+        "A. {1: 'iOS', 2: 'Android'}",
+        "B. {1: 'iOS', 'Android'}",
+        "C. {'iOS', 'Android'}",
+        "D. {1: 'iOS'}"
+      ],
+      "correct_answer": "A",
+      "explanation": "The dictionary was created with a key-value pair of 1: 'iOS'. We can add a new key-value pair in the following manner: dict['key'] = value"
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ncities = {\"UK\":\"London\",\"France\":\"Paris\",\"Germany\":\"Berlin\"}\nfor city in cities.items():\n    print(city)",
+      "options": [
+        "A. London\\nParis\\nBerlin",
+        "B. UK\\nFrance\\nGermany",
+        "C. ('London', 'UK')\\n('Paris', 'France')\\n('Berlin', 'Germany')",
+        "D. ('UK', 'London')\\n('France', 'Paris')\\n('Germany', 'Berlin')"
+      ],
+      "correct_answer": "D",
+      "explanation": "The items() method used on a dictionary fetches the set of key-value pairs. In this example, we will get all the sets as country capital tuples printed out."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\na = 7\nif a % 2 != 0:\nelif a > 4:\n    print(\"hi\")\nelse:\n    print(\"bye\")",
+      "options": [
+        "A. hi",
+        "B. SyntaxError",
+        "C. bye",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The right answer is SyntaxError. The syntax is invalid due to the elif block not having a matching if block before it (the indentation of the if and elif blocks is different)."
+    },
+    {
+      "question": "Is this the correct way to write the code?\nval = 7\nprint(\"hi\") if val < 15 else print(\"bye\")",
+      "options": [
+        "A. Yes, the syntax is correct.",
+        "B. No, the syntax is incorrect."
+      ],
+      "correct_answer": "A",
+      "explanation": "When the if or else statement contains only one line of code, it can be written in the given format so the syntax is correct."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\nfor i in range(1, 3):\n    print(i)\nelse:\n    print(\"hi\")",
+      "options": [
+        "A. 1\\n2\\n3",
+        "B. 1\\n2\\n3\\nhi",
+        "C. 1\\n2",
+        "D. 1\\n2\\nhi"
+      ],
+      "correct_answer": "D",
+      "explanation": "This program will print: 1 2 hi. In a for-else loop, the else block is always executed."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\nfor i in range(1, 4):\n    print(i)\n    break\nelse:\n    print(\"hi\")",
+      "options": [
+        "A. 1\\n2\\n3\\nhi",
+        "B. 1\\n2\\n3",
+        "C. 1",
+        "D. error"
+      ],
+      "correct_answer": "C",
+      "explanation": "The answer is 1. When inserted in the loop, the break statement terminates the loop and the program (in this case)."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ni = 0\nwhile i < 4:\n    i += 1\n    print(i)\n    break\nelse:\n    print(\"Break\")",
+      "options": [
+        "A. Break",
+        "B. 1\\n2\\n3\\n4",
+        "C. SyntaxError",
+        "D. 1"
+      ],
+      "correct_answer": "D",
+      "explanation": "The answer is 1. In this example, the break statement will terminate the loop after the first iteration."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ni = 0\nwhile i < 4:\n    i += 1\n    print(i)\nelse:\n    print(\"Break\")",
+      "options": [
+        "A. 1\\n2\\n3\\nBreak",
+        "B. 1\\n2\\n3\\n4\\nBreak",
+        "C. Break",
+        "D. 1\\n2\\n3\\n4"
+      ],
+      "correct_answer": "B",
+      "explanation": "The answer is 1 2 3 4 Break because the while loop executes until the condition evaluates to False, after which the else block is executed."
+    },
+    {
+      "question": "What is the result of the following code when executed?\ndef fun(x = 4, y = 5):\n    y -= 1\n    return x * y * 1\nprint(fun())",
+      "options": [
+        "A. 20",
+        "B. 19",
+        "C. error",
+        "D. 16"
+      ],
+      "correct_answer": "D",
+      "explanation": "As we are not passing arguments to fun during the function call, the default values will be considered for x and y (4 and 5, respectively). Inside the definition, we are modifying the y value, by decrementing it by 1. Hence the calculation evaluates to 4*4*1 = 16."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ndef fun(x):\n    x[-1] = \"c\"\nval = [\"a\",\"b\",\"c\",\"d\"]\nfun(val);\nprint(val)",
+      "options": [
+        "A. ['a', 'b', 'c', 'c']",
+        "B. ['a', 'b', 'c', 'd']",
+        "C. ['a', 'c', 'c', 'd']",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "Although the function does not return a value, it does change the list provided as an argument. The function changes the last element of index -1 by replacing it with the string \"c\"."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ndef fun(x):\n    return [\"Tea\"]\ncoffees = [\"Cappuccino\",\"Latte\",\"Macchiato\"]\ntea = fun(coffees);\nprint(tea)",
+      "options": [
+        "A. Cappuccino', 'Latte', 'Macchiato'",
+        "B. ['Tea']",
+        "C. Cappuccino', 'Latte', 'Macchiato', 'tea'",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The list is passed to the function as an argument, however it is not used in the body of the function. fun simply returns a new list containing one element, which is captured by the variable tea and printed out to the console."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ndef fact(num):\n    if num == 1:\n        return 1\n    return fact(num-1)*num\nprint(fact(4))",
+      "options": [
+        "A. 10",
+        "B. error",
+        "C. 24",
+        "D. 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "This is a recursive function, which calls itself. First call: the returned value is 4 * fact(3). Second call: the returned value is 3 * fact(2). Third call: the returned value is 2 * fact(1). Fourth call: the returned value is 1. The result is 4 * 3 * 2 * 1 = 24."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ndef grades(param1, param2, *grades):\n    print(param2)\nprint(grades(\"Robert\",\"Dar es salaam\", [\"A\",\"A*\",\"A+\"]))",
+      "options": [
+        "A. Dar es salaam",
+        "B. A', 'A*', 'A+'",
+        "C. Robert",
+        "D. Robert', 'Dar es salaam', ['A', 'A*', 'A+']"
+      ],
+      "correct_answer": "A",
+      "explanation": "The *grades means that the functions expects multiple arguments. The positional parameters param1 and param2 will be assigned with the first two arguments, \"Robert\" and \"Dar es salaam\" respectively. The rest of the arguments will be considered as multiple arguments and assigned to the *grades variable."
+    },
+    {
+      "question": "What is the output of the following code?\ndef fun(**names):\n    for key, value in names.items():\n        print(key, value, end=\" \", sep=\":\")\nfun(NAME=\"Robert\",AGE=29, CITY=\"Dar es salaam\")",
+      "options": [
+        "A. Robert: 29: Dar es salaam",
+        "B. NAME='Robert, AGE=29, CITY='Dar es salaam'",
+        "C. NAME:Robert AGE:29 CITY:Dar es salaam",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "C",
+      "explanation": "In the function definition, **names is used to pass a keyworded, variable-length argument (name-value pairs). The names.items() will return both key and value of each pair."
+    }
+  ],
+  "exam_6": [
+    {
+      "question": "What will be the output when the following code is executed?\nprint(\"London\",\"Berlin\",\"Rome\",\"end=\\\" \\\"\")",
+      "options": [
+        "A. London Berlin Rome end",
+        "B. London Berlin Rome",
+        "C. London Berlin Rome end=",
+        "D. London Berlin Rome \" \""
+      ],
+      "correct_answer": "C",
+      "explanation": "The end=\" \" is not provided as a keyword argument, but just as another argument to the print function since it is enclosed in quotation marks, hence treated as a string."
+    },
+    {
+      "question": "What is the output of the following code when executed?\ndef capitals(**val):\n    for country, capital_city in val.items():\n        print(\"{}-> {}\".format(country, capital_city))\ncapitals(UK=\"London\",France=\"Paris\")",
+      "options": [
+        "A. UK: 'London'\\nFrance: 'Paris'",
+        "B. {(UK -> London),(France -> Paris)}",
+        "C. SyntaxError",
+        "D. UK->London\\nFrance->Paris"
+      ],
+      "correct_answer": "D",
+      "explanation": "The **val parameter holds the name-value arguments as a dictionary. In the function, the key and the value are printed in the specified format."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\nfruits = (\"Apples\", \"Oranges\", \"Bananas\")\nfruit1, fruit2, fruit3 = fruits\nprint(fruit3)",
+      "options": [
+        "A. ('Apples', 'Oranges')",
+        "B. Bananas",
+        "C. Oranges",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The tuples can be unpacked into equivalent number of variables as shown in the example above. Each element in the tuple will be stored in one of the variables, in that order. Hence fruit1 stores Apples, fruit2 stores Oranges, and fruit3 stores Bananas."
+    },
+    {
+      "question": "What will be the output of the following code?\nx = 5\ndef fun(x):\n    x = x - (x-2)\n    return x\nprint(fun(fun(fun(x-1))))",
+      "options": [
+        "A. 4",
+        "B. 2",
+        "C. 3",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "In this example, we are calling fun() 3 times from inside the print statement. The inner function will be executed first, with a value of 4 as an argument. The returned value (2) from this innermost function call is then used as an argument in the next function call. The result from the second function is finally fed to the last function call, which returns 2."
+    },
+    {
+      "question": "What will be the output of the following print statement?\ntupl = (\"bananas\", \"apples\", \"cherries\")\nprint(sorted(tupl))",
+      "options": [
+        "A. SyntaxError",
+        "B. ['apples', 'bananas', 'cherries']",
+        "C. ['bananas', 'apples', 'cherries']",
+        "D. ['cherries', 'bananas', 'apples']"
+      ],
+      "correct_answer": "B",
+      "explanation": "The sorted() function sorts the given data structure alphabetically. The result is the original list, sorted in alphabetical order."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\ncount = 0\nfor i in range(0,2):\n    for j in range(0,2):\n        count+=1\nprint(count)",
+      "options": [
+        "A. 0",
+        "B. 2",
+        "C. 4",
+        "D. 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "The outer loop iterates twice. For each each iteration of the outer loop, the inner loop iterates twice. Hence 2 * 2 = 4 is the count value."
+    },
+    {
+      "question": "What will be the output of the following code when executed?\ndef fun(a, b=1, c=4):\n    print(a + b + c)\nfun(1, 2)\nfun(5, c = 2)\nfun(c = 8, a = 3)",
+      "options": [
+        "A. 7\\n10\\n12",
+        "B. 6\\n8\\n12",
+        "C. 6\\n10\\n12",
+        "D. 7\\n8\\n12"
+      ],
+      "correct_answer": "D",
+      "explanation": "Unless specified, the 2nd and 3rd arguments in fun() are set to take the default values so we only required to provide the value of a. In the first case, the positional arguments a and b take the values of 1 and 2 respectively, and c defaults to 4, hence 1+2+4 = 7. In the second case, a = 5, b = 1, c = 2, hence the result is 8. In the third case, a = 3, b = 1, and c = 8, resulting in 12."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\nstr1 = \"Hello\"\nstr2 = \"HeLLo\"\nprint(str1 == str2.capitalize())",
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correct_answer": "A",
+      "explanation": "The capitalize() function will re-write the word by capitalizing the first letter, and keeping the rest of letters in lower-case. Hence, the result is 'Hello'."
+    },
+    {
+      "question": "What will be the result of the following print statement?\nhigh_fives = [10, 0, 5, 15]\nhigh_fives.sort(reverse=True)\nprint(high_fives)",
+      "options": [
+        "A. SyntaxError",
+        "B. [15, 10, 5, 0]",
+        "C. [0, 5, 10, 15]",
+        "D. [15, 5, 0, 10]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The sort() method on a list will sort the elements in ascending order. However, should you pass reverse=True, the list will then be sorted in descending order. Hence, the resulting list goes from larger to smaller values: [15, 10, 5, 0]."
+    },
+    {
+      "question": "What is the output of the following code when executed?\nnums = [1,0]\nfor i in range(2):\n    nums.insert(0,i)\nprint(nums)",
+      "options": [
+        "A. [0, 1, 0]",
+        "B. [1, 0, 1, 0]",
+        "C. [1, 1, 0, 0]",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "The insert() function is adding the value stored in i at the 0th position for every iteration. Hence the 1,0 are added to the list at 0th index while the original values of 1,0 will be pushed to the right/end of the list."
+    },
+    {
+      "question": "What will the output be when the following code is executed?\nname1 = name2 = name3 = \"Robert\"\nprint(name3)",
+      "options": [
+        "A. name2",
+        "B. Robert",
+        "C. name1",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "B",
+      "explanation": "We can create multiple variables with the same value using the above format (var1 = var2 = var3 = \"Value\")."
+    },
+    {
+      "question": "What is the output of the following code snippet?\na = 0\nb = 1\nwhile a < 1:\n    while b < 2:\n        print(a, b)\n        a += 1;b += 1",
+      "options": [
+        "A. 1 0",
+        "B. 0 1",
+        "C. 1 1",
+        "D. 1 2"
+      ],
+      "correct_answer": "B",
+      "explanation": "The condition of the outer while loop will evaluate to True in the first iteration. Similarly, the inner while loop's condition will evaluate to True in the first iteration. Hence printing out a's value from outer loop (0) and b's value from inner loop. This short program will run only once, since after the first iteration, the condition a < 1 will not be true anymore due to the incrementation."
+    },
+    {
+      "question": "What is the output of the following code when executed?\nme = \"apples\",\nprint(type(me))",
+      "options": [
+        "A. Invalid syntax since a comma shouldn't be there",
+        "B. <class 'tuple'>",
+        "C. <class 'str'>",
+        "D. error"
+      ],
+      "correct_answer": "B",
+      "explanation": "In the first line, a single element with a comma will be created as a tuple. Hence, the data type of me is a tuple."
+    },
+    {
+      "question": "What will be the output when this code is executed?\nlst = [x for x in range(3)]\nprint(lst)",
+      "options": [
+        "A. [1, 2, 3]",
+        "B. [3]",
+        "C. [0, 1, 2, 3]",
+        "D. [0, 1, 2]"
+      ],
+      "correct_answer": "D",
+      "explanation": "This is a list comprehension, a way to define and create lists based on existing lists. We are creating a list by selecting elements from the range 0 up to 3, using a for loop. Each of the elements in this range is collated to make up the new list."
+    },
+    {
+      "question": "How many times will the character \"*\" get printed to the console?\nx=1\nif x>0:\n    print(\"*\")\n    if x<2:\n        print(\"*\")\n    elif x==1:\n        print(\"*\")\n    else:\n        print(\"*\")\nelse:\n    print(\"*\")",
+      "options": [
+        "A. one",
+        "B. two",
+        "C. error",
+        "D. zero"
+      ],
+      "correct_answer": "B",
+      "explanation": "Every print statement is only executed when the corresponding conditional statement evaluates to True. The first condition x > 0 evaluates to True, so one * is printed. The condition of the second nested if statement evaluates to True (x<2) so another * is printed. The elif and else blocks will be ignored since the previous if blocks were executed. Hence only two ** get printed."
+    },
+    {
+      "question": "What is the output of this program after it is executed?\ndef squared(num):\n    global sq\n    sq = num ** 2\nsquared(5)\nprint(sq)",
+      "options": [
+        "A. 25",
+        "B. error",
+        "C. 10",
+        "D. num ** 2"
+      ],
+      "correct_answer": "A",
+      "explanation": "sq was defined as a global keyword inside the function, hence changes in the function are reflected outside the function scope as well."
+    },
+    {
+      "question": "What do you expect the following code to output?\na = False\nb = True\nif a or b:\n    print(\"True\")\nelse:\n    print(\"False\")",
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correct_answer": "A",
+      "explanation": "The if condition is evaluated using the or operator, which results in True if at least one of the operands results is True. In this example, although a is False, b is True, therefore if block gets executed."
+    },
+    {
+      "question": "What is the output of the following code snippet?\naddress_book = {'name': \"Robert\", 'age': 28, 'city': \"Dar es salaam\"}\nwhile address_book:\n    address_book.popitem()\nprint(address_book)",
+      "options": [
+        "A. SyntaxError",
+        "B. {}",
+        "C. {'age': 28, 'city': \"Dar es salaam\"}",
+        "D. {'name': \"Robert\", 'age': 28}"
+      ],
+      "correct_answer": "B",
+      "explanation": "The popitem() method deletes the last element in the series. Hence all the items are deleted as the loop iterates through the elements in address_book, resulting in an empty dictionary."
+    },
+    {
+      "question": "What is the output of this code when 3.14 and 1.0 are entered by the user when prompted and stored variables in pi and radius, respectively?\npi = float(input())\nradius = int(input())\narea = pi * radius **2\nprint(area)",
+      "options": [
+        "A. 3",
+        "B. 9.8",
+        "C. 3.14",
+        "D. ValueError: invalid literal for int() with base 10: '1.0'"
+      ],
+      "correct_answer": "D",
+      "explanation": "The variable radius is expecting an integer, however the user entered a float (1.0). The int(input()) type casting fails."
+    },
+    {
+      "question": "What is the output of the following code snippet:\nprint(\"Hello\",\"World\")\nprint(\"Hello\",\"World\",sep=' ')\nprint(\"Hello\",\"World\",sep=None)",
+      "options": [
+        "A. HelloWorld\\nHello World\\nHelloWorld",
+        "B. Hello World\\nHello World\\nHello World",
+        "C. Hello World\\nHello' 'World\\nHelloWorld",
+        "D. Hello World\\nHello World\\nSyntaxError"
+      ],
+      "correct_answer": "B",
+      "explanation": "All three print statements produce the same output. The sep=' ', sep = None and no sep will all enable the default separator, which is the empty space."
+    },
+    {
+      "question": "What would be the output of the following code?\nmarks= [78,89,92,68]\ndef max_marks(marks):\n    return max(marks)\nprint(max_marks(marks))",
+      "options": [
+        "A. 92",
+        "B. 68",
+        "C. 327",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The answer is 92 because max() returns the maximum value in a list."
+    },
+    {
+      "question": "Which one of these statements is incorrect:",
+      "options": [
+        "A. 0o123 is an example of Octal number representation",
+        "B. 0X111 is an example of Hexadecimal number representation",
+        "C. bin(), hex(), oct() functions convert decimal numbers to binary, hexadecimal and octal numbers",
+        "D. bin() function will bin the values"
+      ],
+      "correct_answer": "D",
+      "explanation": "The bin() converts decimal numbers into other number systems."
+    },
+    {
+      "question": "What will the output be when the following code is executed?\nb = 0b101010 << 2\nprint(bin(b))",
+      "options": [
+        "A. 0b10101011",
+        "B. 0b10101000",
+        "C. 0b101010",
+        "D. 000b101010"
+      ],
+      "correct_answer": "B",
+      "explanation": "Left shift operator shifts the left operand by number of places given in the right operand by filling up with zeros."
+    },
+    {
+      "question": "What is the output of the following code when executed?\ndef add(new_value, values=[]):\n    values.append(new_value)\n    return values\nvals = add(\"Toyota\",[\"BMW\",\"Mercedes\"])\nprint(add(\"Ford\", vals))",
+      "options": [
+        "A. ['Toyota', ['BMW', 'Mercedes'], 'Ford']",
+        "B. ['Toyota', 'BMW', 'Mercedes', 'Ford']",
+        "C. ['BMW', 'Mercedes', 'Toyota', 'Ford']",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "C",
+      "explanation": "The add() function appends a new value to the list given as an argument, and returns the new extended list. During the function call, the returned value is captured by vals variable. Then we are calling the add() function again from within the print statement, adding Ford, thus creating and outputting the final list ['BMW', 'Mercedes', 'Toyota', 'Ford']."
+    },
+    {
+      "question": "What will be the output of the following print statements?\nones = [1]\nones_again = ones.extend([11,111])\nprint(ones)\nprint(ones_again)",
+      "options": [
+        "A. [1, 11, 111]",
+        "B. error",
+        "C. [1, 11, 111]\\nNone",
+        "D. [11, 111, 1]"
+      ],
+      "correct_answer": "C",
+      "explanation": "The extend() method used on a list adds the elements of the specified list provided as an argument to the end of the current list. Hence ones stores [1, 11, 111] and is printed out by the first print statement. However, the extend() function does not return anything, it operates on the list on which it was used (ones). Hence ones_again stores the value of None."
+    },
+    {
+      "question": "What will be the output when the user enters 'quit'?\nwhile True:\n    name = input(\"What is your name?\")\n    if name == 'quit':\n        print(\"Exit\")\n        break\n    else:\n        print(\"Hello, \", name)",
+      "options": [
+        "A. Hello, quit",
+        "B. Hello, name",
+        "C. error",
+        "D. Exit"
+      ],
+      "correct_answer": "D",
+      "explanation": "The if clause evaluates to True as the input matched with 'quit', hence Exit gets printed to the console."
+    },
+    {
+      "question": "Which statement is correct regarding operators in Python?",
+      "options": [
+        "A. Bitwise AND operator returns 1 only if both bits are 1 else 0",
+        "B. Bitwise OR operator returns 0 only if both bits are 0. If any of the bits is 1, it returns 1",
+        "C. All the above",
+        "D. Bitwise XOR operator returns 0 if both bits are either 0 or 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "All the above statements are correct."
+    },
+    {
+      "question": "What will be the output when the following code is executed?\ngreeting = \"Hello\"\ndef func():\n    global greeting\n    greeting = \"Python\"\nfunc()\nprint(greeting)",
+      "options": [
+        "A. Hello Python",
+        "B. Python",
+        "C. error",
+        "D. Hello"
+      ],
+      "correct_answer": "B",
+      "explanation": "The variable greeting declared outside of the function is modified inside the function by defining greeting as a global keyword inside func(). Any changes that were made in this function will now be apply in the global scope (i.e.: outside this function), hence \"Python\" is the output."
+    },
+    {
+      "question": "What is the output of the following code?\nfruits = [\"apples\",\"cherries\"]\nfor fruits[-1] in fruits :\n    print(fruits[-1], end =\"|\")",
+      "options": [
+        "A. apples|cherries",
+        "B. apples|apples|",
+        "C. apples|cherries|",
+        "D. IndexError"
+      ],
+      "correct_answer": "B",
+      "explanation": "In the for loop, the first iteration fetches \"apples\". Usually we set this element on to a local variable - like for f in fruits where the f is the local variable. But in this case what we are doing is a bit weird - we are setting it to a variable called fruits[-1]. Now what is fruits[-1]. Isn't this accessing the element from the fruits list at -1th position? Exactly! That is, we are actually setting the first element fetched during the first iteration (\"apples\") to fruits[-1] which is nothing but the last element - this means we are replacing the \"cherries\" to \"apples\"!! We are actually MODIFYING the main list by running this for loop and assigning it to that local variable!"
+    },
+    {
+      "question": "What will be the output when this code is executed?\nui_elements = dict([('radio_button', 2),('text_box', 3), ('standard_button', 5)])\npopped_element = ui_elements.popitem()\nprint(list(popped_element))",
+      "options": [
+        "A. ['standard_button', 5]",
+        "B. [('radio_button', 2),('text_box', 3)]",
+        "C. ['radio_button', 2]",
+        "D. error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The dictionary is constructed by using tuples enclosed in a list. Popping an item from the dictionary will remove last element. Here we are capturing the last element in a variable by using popitem(), converting the element to a list and printing it out to the console."
+    }
+  ],
+  "exam_7": [
+    {
+      "question": "How would you insert a comment in python?",
+      "options": [
+        "A. #I am a comment",
+        "B. //I am a comment",
+        "C. // I am a comment in python //",
+        "D. comment(I am a comment in python)"
+      ],
+      "correct_answer": "A",
+      "explanation": "# sign is used to initiate a single line comment in python."
+    },
+    {
+      "question": "Who is the creator of Python?",
+      "options": [
+        "A. Anthony hopkins",
+        "B. Guido van Rossum",
+        "C. James Gosling",
+        "D. Yukihiro Matsumoto"
+      ],
+      "correct_answer": "B",
+      "explanation": "Guido van Rossum is the author of python programming language. He started to work on python in 1989."
+    },
+    {
+      "question": "Which of the following is a wrong way to declare a variable in python?",
+      "options": [
+        "A. _ak = \"forrest\"",
+        "B. 123abc = \"forrest\"",
+        "C. _myvar= \"forrest\"",
+        "D. my_var= \"forrest\""
+      ],
+      "correct_answer": "B",
+      "explanation": "Variable names cannot be started with a digit. Rules for declaring variable names: 1. A variable name must start with a letter or the underscore character 2. A variable name cannot start with a number 3. A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ ) 4. Variable names are case-sensitive (age, Age and AGE are three different variables)."
+    },
+    {
+      "question": "What kind of argument can you put into print() function?",
+      "options": [
+        "A. Only numbers",
+        "B. Only strings",
+        "C. All kind of arguments",
+        "D. print() function doesn't support arguments"
+      ],
+      "correct_answer": "C",
+      "explanation": "You can put all kind of arguments in print function. Regardless of their data type."
+    },
+    {
+      "question": "What is the output of below program?\nprint(\"hello world\")\nprint(\"superman\")\nprint()\nprint(\"wonderland\")",
+      "options": [
+        "A. hello world\\nsuperman\\nwonderland",
+        "B. hello world superman wonderland",
+        "C. hello world\\nsuperman\\n\\nwonderland",
+        "D. none of the above"
+      ],
+      "correct_answer": "C",
+      "explanation": "Each print() function utilises a new line in output. Even a blank print() function."
+    },
+    {
+      "question": "What will be the output of following code?\nprint(\"Lion king is a\\ngreat movie\")",
+      "options": [
+        "A. Lion king is a great movie",
+        "B. Lion king is a\\ngreat movie",
+        "C. Lion king is a\\ngreat movie",
+        "D. Lion king is a great movie"
+      ],
+      "correct_answer": "C",
+      "explanation": "\\n has been used to break the line of any string. You can use this inside any string to break the line in your output."
+    },
+    {
+      "question": "What is the correct output for the code below?\nprint(\"red roses and violet roses\")\nprint(\" 'red' roses and 'violet' roses\")\nprint(\"\"\"red roses and violet roses\"\"\")",
+      "options": [
+        "A. red roses and violet roses\\nred roses and violet roses\\nred roses and violet roses",
+        "B. red roses and violet roses\\n'red' roses and 'violet' roses\\nred roses and violet roses",
+        "C. red \"roses\" and \"violet\" roses",
+        "D. none of the above"
+      ],
+      "correct_answer": "B",
+      "explanation": "Because we are using inverted commas inside double inverted commas, python is not gonna ignore the single inverted commas. (see the second line). Although, Triple inverted commas used adjacent to each others will be ignored by python and will be considered (as one as mentioned in third line.)"
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nDict = {'Name': 'Robert', 'age': 30, 3:[2,3,4,5,8]}\nprint(Dict)",
+      "options": [
+        "A. Syntax Error",
+        "B. {'Name', 'age', 3}",
+        "C. {'Robert', 30, [2,3,4,5,8]}",
+        "D. {'Name': 'Robert', 'age': 30, 3: [2, 3, 4, 5, 8]}"
+      ],
+      "correct_answer": "D",
+      "explanation": "When we use dictionaries key-value pair will always be displayed when we print it out."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nfor num in range(1, 10, 3):\n    print(num, end = \",\")",
+      "options": [
+        "A. 1,4,7,",
+        "B. syntax error",
+        "C. 1,2,4,5,6,7,8,9,10",
+        "D. 1,10,3"
+      ],
+      "correct_answer": "A",
+      "explanation": "In this case the for loop will start from 1 and go up to 10 with skipping 2 digits in between because the step value is 3, if the step value was 2 then the result would be like 1,3,5,7,9,."
+    },
+    {
+      "question": "Which of the following the correct output to the mentioned below code?\nprint(\"apple\",\"mangoes\",\"Bananas\",\"Oranges\",\"Watermelon\")",
+      "options": [
+        "A. \"apple\",\"mangoes\",\"Bananas\",\"Oranges\",\"Watermelon\"",
+        "B. apple mangoes Bananas oranges",
+        "C. apple mangoes Bananas Oranges Watermelon",
+        "D. None of the above"
+      ],
+      "correct_answer": "C",
+      "explanation": "print function which are invoked with two or more than two arguments output all arguments in one line after ignoring all commas and inverted commas, all arguments will be separated by a single space."
+    },
+    {
+      "question": "Python is treated as a:",
+      "options": [
+        "A. Compiled language",
+        "B. Assembled language",
+        "C. Interpreted language",
+        "D. None of the above"
+      ],
+      "correct_answer": "C",
+      "explanation": "Python is called an interpreted language because it goes through an interpreter, which turns code you write into the language understood by your computer's processor."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nprint(\"bottle\", \"cup\", \"bag\", \"wallet\", end=\" \")\nprint(\"Mobile\", \"calculator\",\"book\")",
+      "options": [
+        "A. bottle, cup, bag, wallet, Mobile, calculator, book",
+        "B. bottle cup bag wallet Mobile calculator book",
+        "C. bottle cup bag wallet\\nMobile calculator book",
+        "D. bottle, cup, bag, wallet\\nmobile, calculator, book"
+      ],
+      "correct_answer": "B",
+      "explanation": "by default the print function ends with starting a new line, so a new print function will always start with a new line but when we use end = \"\" in print function, the arguments of next print function will be in same line."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nprint(\"bottle\", \"cup\", \"bag\", \"wallet\", sep=\"-\")",
+      "options": [
+        "A. bottle-cup-bag-wallet-sep",
+        "B. bottle, cup, bag, wallet",
+        "C. bottle cup bag wallet",
+        "D. bottle-cup-bag-wallet"
+      ],
+      "correct_answer": "D",
+      "explanation": "sep =\"-\" is used as a separator in between arguments of print command."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nprint(13//(2*2))",
+      "options": [
+        "A. 3",
+        "B. 3.5",
+        "C. 4",
+        "D. Syntax Error"
+      ],
+      "correct_answer": "A",
+      "explanation": "The floor division // rounds the result down to the nearest whole number."
+    },
+    {
+      "question": "Which one is the correct file extension used for python files?",
+      "options": [
+        "A. .ty",
+        "B. .pyt",
+        "C. .py",
+        "D. .pt"
+      ],
+      "correct_answer": "C",
+      "explanation": ".py is the standard extention use for python files."
+    },
+    {
+      "question": "What is the output of the mentioned below code?\nif 2==2.0:\n    print(\"same values\")\nelse:\n    print(\"different values\")",
+      "options": [
+        "A. different values",
+        "B. Same values",
+        "C. syntax error",
+        "D. runtime error"
+      ],
+      "correct_answer": "B",
+      "explanation": "Because values are same, doesn't matter if they are even numbers or floats."
+    },
+    {
+      "question": "What would be the output of the below code?\nfruits = [\"Robert\",\"Karamagi\", \"\"]\nfruits.remove(\"Robert\")\nprint(fruits)",
+      "options": [
+        "A. Robert",
+        "B. ['Karamagi', '']",
+        "C. [\"Robert\",\"Karamagi\"]",
+        "D. [\"Robert\"]"
+      ],
+      "correct_answer": "B",
+      "explanation": "The element \"Robert\" will be removed from the list and will be replaced by the successor \"Karamagi\"."
+    },
+    {
+      "question": "What would be the output of the following code?\nprint((10*2)/5)",
+      "options": [
+        "A. 6",
+        "B. 2",
+        "C. 1",
+        "D. 4.0"
+      ],
+      "correct_answer": "D",
+      "explanation": "Because first we solve the bracket (10*2) which is 20 and then divide 20 by 5 to get the answer \"4\". \"/\" sign means division sign in python."
+    },
+    {
+      "question": "What will be the output of mention below code?\na= \"castle\"\nb= \"army\"\nc , d = a , b\nprint(c,d, sep=\"::\") ",
+      "options": [
+        "A. army::castle",
+        "B. army:castle:",
+        "C. castle::army",
+        "D. none of the above"
+      ],
+      "correct_answer": "C",
+      "explanation": "Variable c took it's value from a, and d took its value from b. then after printing, both values are separated by \"::\"."
+    },
+    {
+      "question": "What is the output of the mentioned below code?\ni = 1\nwhile i < 10:\n    i+=3\n    print(i)",
+      "options": [
+        "A. 4\\n7\\n10",
+        "B. 1\\n4\\n8",
+        "C. 2\\n6\\n10",
+        "D. Syntax Error"
+      ],
+      "correct_answer": "A",
+      "explanation": "A loop will be started with an increment of '3' each time till the series reaches the number 10, which is the defined end limit."
+    },
+    {
+      "question": "What would be the output of the following code?\ntemperature = 105\nif temperature > 96 and temperature < 98:\n    print(\"body is ok\")\nelif temperature > 99 and temperature < 103:\n    print(\"fever detected\")\nelif temperature >103 and temperature < 106:\n    print(\"Emergency, Rush to the hospital\")\nelse:\n    print(\"No data entered\")",
+      "options": [
+        "A. body is ok",
+        "B. fever is detected",
+        "C. Emergency, Rush to the hospital",
+        "D. No data is entered"
+      ],
+      "correct_answer": "C",
+      "explanation": "Because the assigned value to temperature is 105 which is is greater than 103 and less than 106."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\ndef myfun(num):\n    if num >= 4:\n        return num\n    elif num<4:\n        return 2\nprint(myfun(3))",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. Syntax Error",
+        "D. none of the above"
+      ],
+      "correct_answer": "A",
+      "explanation": "Because the assigned argument to function is a number which is less than 4. The condition of our program says that if the number is below 4 then return 2. So \"2\" is the correct answer."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nfruits = (\"pineapple\", \"strawberry\", \"grapes\", \"orange\", \"kiwi\", \"cherry\", \"mango\")\nprint(fruits[-4:-1])",
+      "options": [
+        "A. ('orange', 'kiwi', 'cherry')",
+        "B. ('grapes', 'mango')",
+        "C. ()",
+        "D. (\"pineapple\", \"strawberry\", \"grapes\", \"orange\", \"kiwi\", \"cherry\", \"mango\")"
+      ],
+      "correct_answer": "A",
+      "explanation": "Negative indexing means starting from the end of the tuple. This example returns the items from index -4 (included) to index -1 (exclude) Remember that the last item has the index -1."
+    },
+    {
+      "question": "What is the output of the following code?\naTuple = (200, 300, 400, 500, 600)\nprint(aTuple[-2])\nprint(aTuple[-4:-1])",
+      "options": [
+        "A. 300",
+        "B. 500\\n(300, 400, 500)",
+        "C. None of the above",
+        "D. IndexError: tuple index out of range"
+      ],
+      "correct_answer": "B",
+      "explanation": "Negative indexing means starting from the end of the tuple. [-4:-1] means to select a range in between position -4 and -1."
+    },
+    {
+      "question": "What is the output of the following code?\nname = \"robert\"\nprint(name==\"Robert\")",
+      "options": [
+        "A. TypeError",
+        "B. TRUE",
+        "C. FALSE",
+        "D. UnboundLocalError"
+      ],
+      "correct_answer": "C",
+      "explanation": "Because the value of name variable was \"robert\" which is not as same as \"Robert\", Python is a case sensitive language."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nfor num in range(1, 12, 2):\n    print(num, end = \",\")",
+      "options": [
+        "A. 1.2.3.4.5.6.7.8.9.10.11.12",
+        "B. 1 3 5 7 9 11",
+        "C. 1,3,5,7,9,11,",
+        "D. None of the above"
+      ],
+      "correct_answer": "C",
+      "explanation": "We used for loops here which starts from 1 and with the gap of \"2\" it goes all the way up to 11 and all individual elements are separated by \",\"."
+    },
+    {
+      "question": "What will the output be after running the following code?\ndef magicTrick(num) :\n    if (num % 2 == 0):\n        print('even')\n    else:\n        print(\"odd\")\nmagicTrick(8)",
+      "options": [
+        "A. even",
+        "B. odd",
+        "C. magicTrick",
+        "D. num"
+      ],
+      "correct_answer": "A",
+      "explanation": "Since we pass the value 8 into our function which is divisible by two, hence the number is an even number and if else statement printed out 'even' since it perfectly satisfied the above situation."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\ncontinentOne = str(\"Antarctica\")\ncontinentTwo = \"Antarctica\"\nprint(continentOne == continentTwo)",
+      "options": [
+        "A. FALSE",
+        "B. TRUE",
+        "C. error",
+        "D. undefined variable"
+      ],
+      "correct_answer": "B",
+      "explanation": "The answer is true because str is used to convert string/number data type into string so it has no impact on \"antarctica\" since antarctica is already an string. In other words words both variables are same."
+    },
+    {
+      "question": "Which of the following will convert the string \"hello, life is beautiful\" to \"Hello, Life Is Beautiful\"",
+      "options": [
+        "A. capitalize()",
+        "B. uppercase()",
+        "C. bigcase()",
+        "D. upper()"
+      ],
+      "correct_answer": "A",
+      "explanation": "capitalize() will capitalize first letter of all words."
+    },
+    {
+      "question": "Strings are immutable.",
+      "options": [
+        "A. True",
+        "B. False",
+        "C. Maybe",
+        "D. So"
+      ],
+      "correct_answer": "A",
+      "explanation": "Strings are immutable. You cannot change the object itself, but you can change the reference to the object."
+    }
+  ],
+  "exam_8": [
+    {
+      "question": "Which one of the following is the legal way to declare multiple variables and assign their values in one line?",
+      "options": [
+        "A. a:b:c = \"apple\":\"banana\":\"orange\"",
+        "B. a,b,c = apple, banana, orange",
+        "C. a b c = apple banana orange",
+        "D. a b c = apple, banana, orange"
+      ],
+      "correct_answer": "B",
+      "explanation": "You can declare and new variables and their values just like that, separated by commas."
+    },
+    {
+      "question": "What does tell() function does in python? choose the best answer",
+      "options": [
+        "A. it returns the current position of file handle",
+        "B. none of these",
+        "C. tell function is used to print the strings on console",
+        "D. it cannot be used in python"
+      ],
+      "correct_answer": "A",
+      "explanation": "tell() is used to return the current position of file handle, tell() function returns an integer value and it doesn't take any parameter."
+    },
+    {
+      "question": "Will the below code run without an error?\ntupA = (2,6,8,9)\ntupB = (4,6,7)\ntupC = (6,5,2,1)\ntupA = (tupA + tupB + tupC)\nprint(tupA)",
+      "options": [
+        "A. Yes, the above code will run without throwing any error",
+        "B. The above code is illogical and it will throw an error",
+        "C. Some code will run, and some will throw an error",
+        "D. The error will occur if the user exits the program"
+      ],
+      "correct_answer": "A",
+      "explanation": "tupA, tupB and tupC will combined together and they will become a new tuple which will be reassigned to tupleA, the process is legal and will not throw any error."
+    },
+    {
+      "question": "What is the legal example of creating a function is python?",
+      "options": [
+        "A. def my_function():\\n    print(\"Hello there\")\\nmy_function()",
+        "B. func my_function:\\n    print(\"Hello there\")\\nmy_function()",
+        "C. None of these",
+        "D. function my_function():\\n    print(\"Hello there\")\\nmy_function()"
+      ],
+      "correct_answer": "A",
+      "explanation": "You will use \"def\" to initiate a function in python."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nthistuple = (\"Japan\", \"US\", \"Argentina\", \"Russia\", \"China\", \"Canada\", \"England\")\nprint(thistuple[2:4])",
+      "options": [
+        "A. ('US', 'Argentina')",
+        "B. ('Argentina', 'Russia')",
+        "C. (\"Japan\", \"US\", \"Argentina\", \"Russia\", \"China\", \"Canada\", \"England\")",
+        "D. None of these"
+      ],
+      "correct_answer": "B",
+      "explanation": "[2:4] means to return the values which are on position 3 and position 4. Yes, the element on position 2 will not be printed, it will be skipped. Whereas element on position 4 will be printed, this is the behaviour python shows when we select a particular range."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\ndef func(a,b):\n    return a + b + 3\nprint(func(5))",
+      "options": [
+        "A. 8+b",
+        "B. 5",
+        "C. 0",
+        "D. TypeError"
+      ],
+      "correct_answer": "D",
+      "explanation": "Because the argument requires two values i.e values of a and b in order to return a value but we have provided only one value which is 5, so the program throws an error."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\ntup = len((1, 2, 3))\nprint(tup)",
+      "options": [
+        "A. 0",
+        "B. 3",
+        "C. 2",
+        "D. None of these"
+      ],
+      "correct_answer": "B",
+      "explanation": "len is used to calculate the length. total elements inside brackets will be equal to the length of tuple."
+    },
+    {
+      "question": "What is the correct way to create a variable a float value assigned to it?",
+      "options": [
+        "A. float : x -> 1.9",
+        "B. x= float(1.9)",
+        "C. x= 1.9",
+        "D. x ->float : 1.9"
+      ],
+      "correct_answer": "B",
+      "explanation": "float() can be also be used to make python understand that something is float."
+    },
+    {
+      "question": "What would be the output of the mentioned below code?\n_values = [1, 2, 3, 4, 5, 6, 7, 8]\nprint(_values[4])",
+      "options": [
+        "A. 3",
+        "B. 5",
+        "C. 2",
+        "D. 4"
+      ],
+      "correct_answer": "B",
+      "explanation": "This will give the value of item on position 4, remember the counting is started from zero in lists."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nalphabets = [\"a\", \"b\", \"c\", \"d\", \"e\"]\nword = list(range(0)) + alphabets\nprint(word)",
+      "options": [
+        "A. ['a', 'b', 'c', 'd', 'e']",
+        "B. Syntax error",
+        "C. 0",
+        "D. [0, 'b', 'c', 'd', 'e']"
+      ],
+      "correct_answer": "A",
+      "explanation": "Because list(range(0)) generates no outcome that's why when concatenated with alphabets, it has no effect on the outcome and we have the value of alphabets printed."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nk = (4/2)*3\nprint(k)",
+      "options": [
+        "A. k(6)",
+        "B. 1.2",
+        "C. none of these",
+        "D. 6.0"
+      ],
+      "correct_answer": "D",
+      "explanation": "Simple mathematical operations, first 4 is divided by 2 then multiplied by 3 and finally the value of k is printed out."
+    },
+    {
+      "question": "What python snippet will give 5 in result when you print it out?",
+      "options": [
+        "A. print(2+3)",
+        "B. all of the given options",
+        "C. print((2x2)+1)",
+        "D. print((3-2)+4)"
+      ],
+      "correct_answer": "B",
+      "explanation": "All operations will give the result 5. Hint: solve the expression inside brackets first."
+    },
+    {
+      "question": "What would be the correct output of mentioned below code?\nprint(\"titanic\", \"was\", \"a\", \"huge\", \"ship\", sep=\"*\",end=\"|\")\nprint(\"but\", \"sadly\",\"it\",\"sank\")",
+      "options": [
+        "A. titanic|was|a|huge|ship|*but sadly it sank",
+        "B. none of these",
+        "C. titanic*was*a*huge*ship|but sadly it sank",
+        "D. titanic was a huge ship but sadly it sank"
+      ],
+      "correct_answer": "C",
+      "explanation": "All elements are separated by * and at the end | is printed to separate both print function."
+    },
+    {
+      "question": "What will be the output of the mentioned below code?\nval = 20\nif val<40:\nelse:\n    print(\"less than 40\")\nprint(\"greater than 40\")",
+      "options": [
+        "A. syntax error",
+        "B. less than 40",
+        "C. greater than 40",
+        "D. less than 40 greater than 40"
+      ],
+      "correct_answer": "B",
+      "explanation": "We used a simple if else statement here, since the input value is lesser than 20 so it satisfied the first condition and printed out \"less than 40\"."
+    },
+    {
+      "question": "How do you find out the data type of any variable in python?",
+      "options": [
+        "A. x=type().('I am string\")",
+        "B. x= (type(\"I am string\"))",
+        "C. x= (typeof(\"I am string\"))",
+        "D. x= (typeOf(\"I am string\"))"
+      ],
+      "correct_answer": "B",
+      "explanation": "type() is used to know the data type of any variable, in this case it will give <class 'str'> in print output."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nx = \"Hello\"\nprint(bool(x))",
+      "options": [
+        "A. FALSE",
+        "B. Hello",
+        "C. TRUE",
+        "D. bool(x)"
+      ],
+      "correct_answer": "C",
+      "explanation": "The bool() function allows you to evaluate any value, and give you True or False in return, if your value has some sort of content then it will always be evaluated to TRUE."
+    },
+    {
+      "question": "What will be the output of mentioned below code snippet?\nmyDict= {\"House No. = \": \"191\", \"country = \":\"Tanzania\"}\nmyDict[\"House No. = \"] = ['street no.']\nprint(myDict)",
+      "options": [
+        "A. None of these",
+        "B. {'House No. = ': ['street no.'], 'country = ': 'Tanzania'}",
+        "C. {'House No' , 'Tanzania'}",
+        "D. {'191' , 'Tanzania'}"
+      ],
+      "correct_answer": "B",
+      "explanation": "Because House No. has been replaced by street no."
+    },
+    {
+      "question": "What is the legal way to create an string in python?",
+      "options": [
+        "A. my_string = str(89732)",
+        "B. my_string = \"I am an string\"",
+        "C. my_string =str(\"I am an string\")",
+        "D. All of the given options"
+      ],
+      "correct_answer": "D",
+      "explanation": "When you use \"str\" property, anything inside () becomes string. So all mentioned methods are the legal ways to create strings in python."
+    },
+    {
+      "question": "What would be the output of the mentioned below code?\ne = {'books':2,'pens':2}\ne['books'] = 3\nprint(e)",
+      "options": [
+        "A. (3,2)",
+        "B. syntax error",
+        "C. {'books': 2, 'pens': 2}",
+        "D. {'books': 3, 'pens': 2}"
+      ],
+      "correct_answer": "D",
+      "explanation": "We used \"dictionary\" here, dictionaries involve key:value pairs, you can update the value of any key like we did, we updated the value of books to 3."
+    },
+    {
+      "question": "which of the following is the right way to create a variable with numeric value 6?",
+      "options": [
+        "A. my_var = \"6\"",
+        "B. my_var = 6",
+        "C. my_var = str(6)",
+        "D. my_var -> 6"
+      ],
+      "correct_answer": "B",
+      "explanation": "Both a and b will give the same results. int() is used to convert make sure that whatever number you put inside () is a number (float/whole number)."
+    },
+    {
+      "question": "What would be the output of the mentioned below code?\ndef func(num1 = 3, num2 = 5):\n    print(num1 * num2)\nfunc(num1 = 4)",
+      "options": [
+        "A. 4",
+        "B. 15",
+        "C. num1 * num2",
+        "D. 20"
+      ],
+      "correct_answer": "D",
+      "explanation": "Because we have passed an argument in our function that will give num1 = 4, whereas num2 remain unchanged in passing argument. So when num1=4 passes into function it prints (4 x 5) which is 20."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nx = 1\nwhile x < 3:\n    print(x)\n    x += 1",
+      "options": [
+        "A. 1\\n2",
+        "B. 2 and 2",
+        "C. 1 and 1",
+        "D. 1 and 1\\n2 and 2"
+      ],
+      "correct_answer": "A",
+      "explanation": "This will print x as long as x is less than 3."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\ndef volume_cube(side):\n    return side ** 3\nprint(volume_cube(4))",
+      "options": [
+        "A. 4",
+        "B. 16",
+        "C. 12",
+        "D. 64"
+      ],
+      "correct_answer": "D",
+      "explanation": "\"side ** 3\" means \"side raise to the power of 3\". so you passed number 4 in the function that's why it would give 4x4x4 = 64 as a result."
+    },
+    {
+      "question": "What would be the output of mentioned below code?\nprog_lang = ['Python', 'JavaScript', 'C++', 'Ruby', 'C']\nprog_lang.pop(0)\nprint(prog_lang)",
+      "options": [
+        "A. 0",
+        "B. ['Javascript', 'C++']",
+        "C. ['Python', 'Javascript', 'C++', 'Ruby', 'C']",
+        "D. ['JavaScript', 'C++', 'Ruby', 'C']"
+      ],
+      "correct_answer": "D",
+      "explanation": "This will pop out the element at position zero, right now 'python' is at position zero so it will pop out python from the list."
+    },
+    {
+      "question": "What would be the output of the mentioned below code?\ntuple_one1 = (1, 2, 3, 4)\ntuple_two2 = (\"Japan\", \"Korea\")\ntuple_three3 = (tuple_one1 + tuple_two2)\nprint(tuple_three3)",
+      "options": [
+        "A. None of these",
+        "B. syntax error",
+        "C. (1, 2, 3, 4, 'Japan', 'Korea')",
+        "D. (1 2 3 4 Japan Korea)"
+      ],
+      "correct_answer": "C",
+      "explanation": "Because tuple_one1 and tuple_two2 have been combined together. You can combine tuples like this."
+    },
+    {
+      "question": "What would be the correct output of mentioned below code?\ndef fun(x, y):\n    return y ** x\nprint(fun(2,3))",
+      "options": [
+        "A. 0",
+        "B. 16",
+        "C. 8",
+        "D. 9"
+      ],
+      "correct_answer": "D",
+      "explanation": "** means y to the power of x. which is (3^2 = 9). The function expects two arguments and we provide them as x= 2 and y= 3."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nk = 12\nd = 14\ne = k+d\nprint(e)",
+      "options": [
+        "A. 8",
+        "B. 2",
+        "C. 26",
+        "D. k+d"
+      ],
+      "correct_answer": "C",
+      "explanation": "12+14 are added together to become 26. The result of 12+14 is assigned to the variable e, then we printed out the value of e (which is 26)."
+    },
+    {
+      "question": "What would be the output of the mentioned below code?\nx = range(3)\nfor n in x:\n    print(n)",
+      "options": [
+        "A. 0\\n1\\n2\\n3",
+        "B. 0\\n1\\n2",
+        "C. 0",
+        "D. 0 1 2 3"
+      ],
+      "correct_answer": "B",
+      "explanation": "Because a loop has been started that has a range from 0 to 3, so the counting will start from 0 and goes up to 2, (as a rule 3 will not be included in the printed list)."
+    },
+    {
+      "question": "Which of the mentioned below statement is true about \"keyword\"?",
+      "options": [
+        "A. keyword are reserved for number data type",
+        "B. keywords are used to optimise your program for better debugging",
+        "C. keywords can never be used as variables",
+        "D. keywords must be in a program for it to run"
+      ],
+      "correct_answer": "C",
+      "explanation": "Keywords are special reserved words in python which are used to define the syntax and structure of python language. We cannot use them as a name of any variables, functions or any other identifier."
+    },
+    {
+      "question": "The operator // means ___________ in python",
+      "options": [
+        "A. this operator doesn't belong to python",
+        "B. it is used to initiate a comment in python",
+        "C. it is used for debugging the existing code",
+        "D. it is used as a floor division operator"
+      ],
+      "correct_answer": "D",
+      "explanation": "// is used as a floor division operator in python. the floor division rounds the result down to the nearest whole number."
+    }
+  ],
+  "exam_9": [
+    {
+      "question": "What does the following code print to the console?\nfirst_name, last_name = \"robert\", \"karamagi\"\nprint(f\"{first_name} {last_name} is an author\")",
+      "options": [
+        "A. TypeError",
+        "B. \"{first_name} {last_name} is an author\"",
+        "C. robert karamagi is an author",
+        "D. A Blank Screen"
+      ],
+      "correct_answer": "C",
+      "explanation": "\"robert karamagi is an author\" is printed to the console. first_name, last_name = \"robert\", \"karamagi\" is an example of multiple assignment in Python. This syntactic sugar makes it easier to simultaneously assign multiple values. String interpolation is used to embed the two variables in a string."
+    },
+    {
+      "question": "What is the output of the mentioned below code?\nx = 3.5\nprint(type(x))",
+      "options": [
+        "A. <class 'float'>",
+        "B. <class 'str'>",
+        "C. <class 'int'>",
+        "D. <class 'bool'>"
+      ],
+      "correct_answer": "A",
+      "explanation": "In python a float refers to a number that has decimal places."
+    },
+    {
+      "question": "What does the following code print to the console?\nif 5 > 10:\n    print(\"fan\")\nelif 8 != 9:\n    print(\"glass\")\nelse:\n    print(\"cream\")",
+      "options": [
+        "A. glass",
+        "B. fan",
+        "C. cream",
+        "D. fanglasscream"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"glass\" is printed. If the boolean condition associated with the if is False and the boolean condition associated with the elif is True, then the code associated with the elif will be executed."
+    },
+    {
+      "question": "What does the following code print?\ndef add(num1, num2):\n    return num1 + num2\nprint(add(3, 4))",
+      "options": [
+        "A. 3",
+        "B. 7",
+        "C. 0",
+        "D. 4"
+      ],
+      "correct_answer": "B",
+      "explanation": "7 is printed. The add function takes two number arguments and returns the sum of the two numbers. num1 and num2 are referred to as parameters. add(3, 4) is an example of function invocation. 3 and 4 are arguments that are passed to the function when it is invoked."
+    },
+    {
+      "question": "What does the following code print to the console.\nletters = [\"b\", \"a\", \"y\", \"a\"]\nindex = letters.index(\"a\")\nprint(index)",
+      "options": [
+        "A. 2",
+        "B. 1",
+        "C. 0",
+        "D. 3"
+      ],
+      "correct_answer": "B",
+      "explanation": "1 is printed. The index() method prints the index of the first occurrence of an item in a list. The string \"a\" is in positions 1 and 3. The index() method returns 1 in this example because that's the index of the first \"a\" in the list."
+    },
+    {
+      "question": "What does the following code print to the console?\nif False:\n    print(\"Nissan\")\nelif True:\n    print(\"Ford\")\nelif True:\n    print(\"BMW\")\nelse:\n    print(\"Audi\")",
+      "options": [
+        "A. Nissan",
+        "B. BMW",
+        "C. Ford",
+        "D. Audi"
+      ],
+      "correct_answer": "C",
+      "explanation": "\"Ford\" is printed. The first elif that is True will be executed when multiple elif statements are True."
+    },
+    {
+      "question": "What does the following code print to the console?\nif 1:\n    print(\"1 is truthy!\")\nelse:\n    print(\"???\")",
+      "options": [
+        "A. 1 is truthy!",
+        "B. ???",
+        "C. None of these",
+        "D. Error"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"1 is truthy!\" is printed. 1 does not equal True, but it's considered True in a boolean context. Values that are considered True in a boolean context are called \"truthy\" and values that are considered False in a boolean context are called \"falsy\"."
+    },
+    {
+      "question": "What does the following code print to the console.\nevens = [2, 4, 6]\nlast_num = evens.pop()\nprint(last_num)",
+      "options": [
+        "A. 4",
+        "B. 6",
+        "C. 2",
+        "D. 2 4 6"
+      ],
+      "correct_answer": "B",
+      "explanation": "6 is printed. The pop() method returns the last element in a list and removes the last element from a list."
+    },
+    {
+      "question": "What does the following code print to the console?\nlanguages = [\"spanish\"]\nlanguages.extend([\"chinese\", \"polish\"])\nprint(languages)",
+      "options": [
+        "A. [\"spanish\"]",
+        "B. ['spanish', 'chinese', 'polish']",
+        "C. [\"chinese\", \"polish\"]",
+        "D. [\"chinese\"]"
+      ],
+      "correct_answer": "B",
+      "explanation": "['spanish', 'chinese', 'polish'] is printed. The extend method is useful for adding multiple items to a list. We could have used two append statements, but this syntax is more verbose."
+    },
+    {
+      "question": "What does the following code print to the console?\nhair_color = \"blue\"\nif 3 > 2:\n    if hair_color == \"black\":\n        print(\"You rock!\")\n    else:\n        print(\"Boring\")",
+      "options": [
+        "A. Boring",
+        "B. You rock!",
+        "C. blue",
+        "D. black"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"Boring\" is printed. This is an example of a nested if statement. The boolean condition for the exterior if statement (3 > 2) evaluates to True so we enter the inner if statement. The boolean condition for the inner if statement (hair_color == \"black\") evaluates to False, so the code block associated with the inner else statement is executed."
+    },
+    {
+      "question": "What does the following code print to the console?\nnums = [1, 2, 3, 4, 1, 4, 1]\nprint(nums.count(1))",
+      "options": [
+        "A. 2",
+        "B. 1",
+        "C. 4",
+        "D. 3"
+      ],
+      "correct_answer": "D",
+      "explanation": "3 is printed. The count method returns the number of times an element is in a list."
+    },
+    {
+      "question": "What does the following code print to the console?\nprint(True and True)",
+      "options": [
+        "A. True",
+        "B. False",
+        "C. True and True",
+        "D. True and False"
+      ],
+      "correct_answer": "A",
+      "explanation": "True is printed to the console. The and operator returns True when both of the operands are True."
+    },
+    {
+      "question": "What does the following code print to the console?\nfruits = [\"apple\", \"pear\", \"cherry\"]\nprint(fruits[-1])",
+      "options": [
+        "A. pear",
+        "B. cherry",
+        "C. ()",
+        "D. apple"
+      ],
+      "correct_answer": "B",
+      "explanation": "\"cherry\" is printed to the console. Negative indexing is used to fetch items from a list, starting at the end of the list. \"cherry\" is in position -1, \"pear\" is in position -2, and apple is in position -3. In this example, we can fetch \"cherry\" with either fruits[2] or fruits[-1]."
+    },
+    {
+      "question": "What does the following code print?\nletters = [\"beach\", \"car\"]\nfunified = list(map(lambda word: f\"{word} is fun!\", letters))\nprint(funified)",
+      "options": [
+        "A. ['car is fun!']",
+        "B. ['beach is fun!']",
+        "C. ['beach is fun!', 'car is fun!']",
+        "D. [\"beach\", \"car\"]"
+      ],
+      "correct_answer": "C",
+      "explanation": "['beach is fun!', 'car is fun!'] is printed. The map() function is used to iterate over every element in the letters array and append the \" is fun!\" string. The map() function takes an anonymous function as the first argument and a list as the second argument."
+    },
+    {
+      "question": "What does the following code print to the console?\nprint(\"lion\" == \"cat\" or 99 != 88)",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. lion",
+        "D. cat"
+      ],
+      "correct_answer": "B",
+      "explanation": "True is printed. \"lion\" == \"cat\" evaluates to False and 99 != 88 evaluates to True. False or True evaluates to True for the final result."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nmarks = str(6)\nprint(type(marks))",
+      "options": [
+        "A. <class 'str'>",
+        "B. <class 'float'>",
+        "C. <class 'int'>",
+        "D. <class 'marks'>"
+      ],
+      "correct_answer": "A",
+      "explanation": "str is used to convert the numbers and floats into string data type."
+    },
+    {
+      "question": "What is the output of the mentioned below code?\nprint(bool(\"Australia\"))",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. Australia",
+        "D. bool"
+      ],
+      "correct_answer": "B",
+      "explanation": "print(bool(\" \")) is used to indicate if something exists inside the inverted commas or not. If you write anything inside the inverted the evaluation will be TRUE and if you leave this empty then the evaluation will be FALSE."
+    },
+    {
+      "question": "Which of the following is true about Python dictionaries:",
+      "options": [
+        "A. Dictionaries are mutable and can be nested to any depth",
+        "B. Items are accessed by their position in a Dictionary.",
+        "C. Dictionaries are used to call functions",
+        "D. Dictionaries can be nested to any depth"
+      ],
+      "correct_answer": "A",
+      "explanation": "Python dictionaries are similar to lists in that they are mutable and can be nested to any arbitrary depth (constrained only by available memory). The other option is wrong because Dictionary elements are accessed by key. Unlike with list indexing, the order of the items in a dictionary plays no role in how the items are accessed."
+    },
+    {
+      "question": "What does the following code print to the console?\nprint(\"mouse\" != \"mouse\")",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. 0",
+        "D. mouse\" != \"mouse"
+      ],
+      "correct_answer": "A",
+      "explanation": "False is printed because the string \"mouse\" is equivalent to the string \"mouse\". The != operator returns False when the operands are the same and True when the operands are different."
+    },
+    {
+      "question": "What is the key difference between Python scripts and modules?",
+      "options": [
+        "A. The main difference between a module and a script is that modules are meant to be imported, while scripts are made to be directly executed.",
+        "B. The main difference between a module and a script is that scripts are meant to be imported, while modules are made to be directly executed.",
+        "C. Scripts are short and Modules are long",
+        "D. Modules are simple and Scripts are complicated"
+      ],
+      "correct_answer": "A",
+      "explanation": "A plain text file containing Python code that is intended to be directly executed by the user is usually called script, which is an informal term that means top-level program file. On the other hand, a plain text file, which contains Python code that is designed to be imported and used from another Python file, is called module."
+    },
+    {
+      "question": "What does the following code print to the console.\nflowers = [\"rose\", \"tulip\"]\nflowers.clear()\nprint(flowers)",
+      "options": [
+        "A. []",
+        "B. [\"rose\"]",
+        "C. [\"rose\", \"tulip\"]",
+        "D. flowers"
+      ],
+      "correct_answer": "A",
+      "explanation": "[] is printed. The clear() method deletes all items in a list."
+    },
+    {
+      "question": "What does the following code print to the console.\nbases = [\"first\", \"second\", \"third\", \"fourth\"]\nbases.remove(\"fourth\")\nprint(bases)",
+      "options": [
+        "A. ['first', 'second', 'third']",
+        "B. ['first']",
+        "C. ['first', 'second']",
+        "D. [\"second\", \"third\", \"fourth\"]"
+      ],
+      "correct_answer": "A",
+      "explanation": "['first', 'second', 'third'] is printed. The remove() method deletes an item from a list."
+    },
+    {
+      "question": "What does the following code print?\ndef loud(sound):\n    return f\"{sound} is noisy\"\nprint(loud(\"factory\", \"explosion\"))",
+      "options": [
+        "A. TypeError",
+        "B. {sound} is noisy",
+        "C. None of these",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "This code raises a TypeError with the following message: loud() takes 1 positional argument but 2 were given. The loud function was written to only accept one argument, but two arguments were supplied when the function was invoked in this example: loud(\"factory\", \"explosion\"). The code will error out when extra arguments are supplied."
+    },
+    {
+      "question": "What does the following print to the console.\nresult = 0\nnumbers = [2, 4, 6]\nfor num in numbers:\n    result = result + num\nprint(result)",
+      "options": [
+        "A. 2",
+        "B. 8",
+        "C. 12",
+        "D. Result"
+      ],
+      "correct_answer": "C",
+      "explanation": "12 is printed. The for loop iterates over every element in the numbers list and sums them in the result variable. for loops are similar to while loops, but they allow for less typing because counter variables aren't needed."
+    },
+    {
+      "question": "Which of the following is the correct example of a dictionary in python?",
+      "options": [
+        "A. thisdict = (brand->ford, model->Mustang, year->1964)",
+        "B. thisdict = (\"brand\", \"model\", \"year\")",
+        "C. thisdict = (brand:ford, model: Mustang, year: 1964)",
+        "D. thisdict = {\"brand\": \"Ford\", \"model\": \"Mustang\", \"year\": 1964}"
+      ],
+      "correct_answer": "D",
+      "explanation": "The correct answer reflects the legal way to make a dictionary in python. A dictionary is a collection which is unordered, changeable and indexed. In Python dictionaries are written with curly brackets, and they have keys and values."
+    },
+    {
+      "question": "What does the following code print to the console?\nif \"cat\" == \"dog\":\n    print(\"prrrr\")\nelse:\n    print(\"ruff\")",
+      "options": [
+        "A. None of these",
+        "B. syntax error",
+        "C. prrrr",
+        "D. ruff"
+      ],
+      "correct_answer": "D",
+      "explanation": "\"ruff\" is printed. The boolean condition (\"cat\" == \"dog\") evaluates to false, so the code block associated with the if is skipped and the code block associated with the else is executed."
+    },
+    {
+      "question": "What does the following print to the console.\nword = \"\"\ncounter = 0\nletters = [\"c\", \"a\", \"r\"]\nwhile counter < len(letters):\n    word = word + letters[counter]\n    counter = counter + 1\nprint(word)",
+      "options": [
+        "A. \"c\", \"a\", \"r\"",
+        "B. c, a, r",
+        "C. car",
+        "D. word"
+      ],
+      "correct_answer": "C",
+      "explanation": "\"car\" is printed. The word variable is initially set to the empty string and a while loop is used to iterate over every item in the letters list. Each letter is appended to the word variable and the counter is incremented for each loop iteration."
+    },
+    {
+      "question": "Which one of the following is the right sign to initiate a comment in python?",
+      "options": [
+        "A. *",
+        "B. {}",
+        "C. ^",
+        "D. #"
+      ],
+      "correct_answer": "D",
+      "explanation": "# sign is used to write a one line comment in python."
+    },
+    {
+      "question": "What does the following code print to the console?\nsome_names = [\"li\", \"fei\"]\nmore_names = [\"mike\", \"phil\"]\nprint(some_names + more_names)",
+      "options": [
+        "A. ['li', 'fei', 'mike', 'phil']",
+        "B. [\"li\", \"fei\"]",
+        "C. ['li', 'fei']",
+        "D. some_names + more_names"
+      ],
+      "correct_answer": "A",
+      "explanation": "['li', 'fei', 'mike', 'phil'] is printed. The + operator combines two arrays into a single array. The + operator performs array concatenation when both of the operands are arrays ([\"li\", \"fei\"] and [\"mike\", \"phil\"] are the operands). In previous lessons, we've seen how the + operator performs addition when the operands are numbers (e.g. 3 + 4) and performs string concatenation when the operands are strings (e.g. \"big\" + \"law\")."
+    },
+    {
+      "question": "The Python interpreter takes the code that you write and converts it to the language that the computer's hardware understands. Is this statement True or False?",
+      "options": [
+        "A. True",
+        "B. False"
+      ],
+      "correct_answer": "A",
+      "explanation": "The interpreter is the program you'll need to run Python code and scripts. Technically, the interpreter is a layer of software that works between your program and your computer hardware to get your code running."
+    }
+  ],
+  "exam_10": [
+    {
+      "question": "What will be the output of mentioned below program:\nx = range(3, 10, 2)\nfor n in x:\n    print(n)",
+      "options": [
+        "A. 5\\n7\\n9",
+        "B. 3\\n5\\n7\\n9",
+        "C. 3\\n9",
+        "D. 3\\n10\\n2"
+      ],
+      "correct_answer": "B",
+      "explanation": "This will create a sequence of numbers from 3 to 9, but increment by 2."
+    },
+    {
+      "question": "What does the following code return?\na = [x ** 2 for x in range(6)]\nprint(a)",
+      "options": [
+        "A. [0, 1, 4, 9, 16, 25]",
+        "B. [0, 1]",
+        "C. TypeError",
+        "D. a"
+      ],
+      "correct_answer": "A",
+      "explanation": "[0, 1, 4, 9, 16, 25] is printed. This code squares all the numbers in range(6). This code is an example of a list comprehension. List comprehensions are elegant ways to create lists from other lists."
+    },
+    {
+      "question": "What does the following code print to the console?\nprint(\"I am Batman\")\n# print(\"give me food!\")",
+      "options": [
+        "A. I am Batman",
+        "B. I am Batman give me food!",
+        "C. give me food!",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"I am Batman\" is printed to the console, but \"give me food!\" is not printed. The pound sign (#) is used to make comments. Comments are added to code for human readers and aren't interpreted by Python."
+    },
+    {
+      "question": "Which of these in not a core data type?\nLists\nDictionary\nTuples\nClass",
+      "options": [
+        "A. Class",
+        "B. Lists",
+        "C. Tuples",
+        "D. Dictionary"
+      ],
+      "correct_answer": "A",
+      "explanation": "Class is a user defined data type."
+    },
+    {
+      "question": "What does the following code print?\ndress = (\"sock\", \"shirt\", \"hat\")\ndress[0] = \"pants\"\nprint(dress)",
+      "options": [
+        "A. pants",
+        "B. \"pants\", \"belt\", \"hat\"",
+        "C. TypeError",
+        "D. dress"
+      ],
+      "correct_answer": "C",
+      "explanation": "This code raises a TypeError with the following message: 'tuple' object does not support item assignment. Tuples are immutable so items in a tuple cannot be replaced."
+    },
+    {
+      "question": "What does the following code print to the console?\nif 99:\n    print(\"99 is truthy! Thanks for speaking the truth\")\nelse:\n    print(\"Well this is wrong\")",
+      "options": [
+        "A. 99 is truthy! Thanks for speaking the truth",
+        "B. Well this is wrong",
+        "C. 99 is truthy! Thanks for speaking the truth Well this is wrong",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"99 is truthy! Thanks for speaking the truth\" is printed. 99 does not equal True, but it's considered True in a boolean context. Values that are considered True in a boolean context are called \"truthy\" and values that are considered False in a boolean context are called \"falsy\"."
+    },
+    {
+      "question": "What is CPython?",
+      "options": [
+        "A. A module of python to debug errors.",
+        "B. Its a programming language",
+        "C. The default implementation of the Python programming language.",
+        "D. C# Python"
+      ],
+      "correct_answer": "C",
+      "explanation": "CPython is the reference implementation of the Python programming language. Written in C and Python, CPython is the default and most widely used implementation of the language. CPython can be defined as both an interpreter and a compiler as it compiles Python code into bytecode before interpreting it. It has a foreign function interface with several languages including C, in which one must explicitly write bindings in a language other than Python."
+    },
+    {
+      "question": "What will be the output of the following Python code?\nprint(0xA + 0xB + 0xC)",
+      "options": [
+        "A. 0xA0xB0xC",
+        "B. 0x22",
+        "C. Error",
+        "D. 33"
+      ],
+      "correct_answer": "D",
+      "explanation": "0xA and 0xB and 0xC are hexadecimal integer literals representing the decimal values 10, 11 and 12 respectively. There sum is 33."
+    },
+    {
+      "question": "Which of the following will print the total numbers of 'A' in the word: \"HOW ARE YOU\"?\nword = \"HOW ARE YOU\"",
+      "options": [
+        "A. print(word(A).count)",
+        "B. print(count(A))",
+        "C. print(word.count('A'))",
+        "D. print.A"
+      ],
+      "correct_answer": "C",
+      "explanation": "count() function in an inbuilt function in python programming language that returns the number of occurrences of a substring in the given string. in the above question we are trying to figure out that how many times the letter 'A' is used in the string, so our count() function will help us in figuring this out!"
+    },
+    {
+      "question": "What does the following code print?\nfrom functools import reduce\nnums = [[2, 2, 13, 15], [30, 45]]\nres = []\nfor i in nums:\n    r = reduce(lambda x, y: x + y, i)\n    res.append(r)\nprint(res)",
+      "options": [
+        "A. [31, 74]",
+        "B. Both",
+        "C. [32, 75]",
+        "D. [2, 2, 13, 15]"
+      ],
+      "correct_answer": "C",
+      "explanation": "[32, 75] is printed. A for loop is used to iterate over each sub-list. reduce is used to sum all of the numbers in each sub-list and append the sum to the res list."
+    },
+    {
+      "question": "What will be the output of the following Python code?\nstr=\"hello\"\nprint(str[:2])",
+      "options": [
+        "A. hello",
+        "B. olleh",
+        "C. lo",
+        "D. he"
+      ],
+      "correct_answer": "D",
+      "explanation": "We are printing only the 1st two bytes of string and hence the answer is \"he\"."
+    },
+    {
+      "question": "What does the following code print?\nnums = [3, 5, 16, 27]\nsome_nums = list(filter(lambda num: num < 10, nums))\nprint(some_nums)",
+      "options": [
+        "A. [3]",
+        "B. [3, 5]",
+        "C. [5]",
+        "D. [3, 5, 16, 27]"
+      ],
+      "correct_answer": "B",
+      "explanation": "[3, 5] is printed. The filter() function is used to create an array that only includes the numbers less than 10. filter() takes an anonymous function as the first argument and a list as the second argument."
+    },
+    {
+      "question": "What is a correct syntax to return the first character in a string?",
+      "options": [
+        "A. x = \"Hello\"[0]",
+        "B. x = sub(\"Hello\", 0, 1)",
+        "C. x = \"Hello\".sub(0, 1)",
+        "D. x -> Hello(1)"
+      ],
+      "correct_answer": "A",
+      "explanation": "\"Hello\" is the string whereas [0] will return the first element of that string. If we used [1] It would have returned the second character of the string. Positions in string starts from 0."
+    },
+    {
+      "question": "What does the following code print to the console?\na = {1, 2, 3, 4, 5, 6}\nb = {3, 4, 5}\nprint(a.difference(b))",
+      "options": [
+        "A. {1, 2, 6}",
+        "B. {1, 2, 6, 7}",
+        "C. {1, 6}",
+        "D. {3, 4, 5}"
+      ],
+      "correct_answer": "A",
+      "explanation": "{1, 2, 6} is printed. The difference() method returns all the elements that are in set a, but are not in set b. b.difference(a) would return set(). since all elements of b are present in a."
+    },
+    {
+      "question": "What does the following code print?\nletters = (\"a\", \"b\", \"d\")\nprint(letters[-1])",
+      "options": [
+        "A. b",
+        "B. a",
+        "C. d",
+        "D. -1"
+      ],
+      "correct_answer": "C",
+      "explanation": "\"d\" is printed. Negative indexing can be used to fetch items from the end of the tuple. -1 is the last position in the tuple, -2 is the second to last position in the tuple, and so forth."
+    },
+    {
+      "question": "What does the following code print?\ndef add(x, y):\n    return x / y\nprint(add(6, 4))",
+      "options": [
+        "A. 1",
+        "B. 2",
+        "C. 1.5",
+        "D. 10"
+      ],
+      "correct_answer": "C",
+      "explanation": "1.5 is printed. The add function takes two number arguments and returns the division of the two numbers. x and y are referred to as parameters. add(6, 4) is an example of function invocation. 6 and 4 are arguments that are passed to the function when it is invoked."
+    },
+    {
+      "question": "What does the following code print?\nstuff = (\"mobile\", \"pen\", \"mobile\")\nprint(stuff.count(\"mobile\"))",
+      "options": [
+        "A. 2",
+        "B. 0",
+        "C. 1",
+        "D. 6"
+      ],
+      "correct_answer": "A",
+      "explanation": "2 is printed. The count() method returns the number of times an item is present in a tuple."
+    },
+    {
+      "question": "In a Python program, a control structure:",
+      "options": [
+        "A. Defines program-specific data structures",
+        "B. Manages the input and output of control characters.",
+        "C. Dictates what happens before the program starts and after it terminates",
+        "D. Directs the order of execution of the statements in the program."
+      ],
+      "correct_answer": "D",
+      "explanation": "Control structures determine which statements in the program will be executed and in what order, allowing for statements to be skipped over or executed repeatedly. if, if/else, and if/elif/else statements are all examples of control structures that allow for statements to be skipped over or executed conditionally. The order of execution of statements in a program is called control flow."
+    },
+    {
+      "question": "Write down the value of x in output after executing the code given below:\ndef funA(a):\n    return a\ndef funB(b):\n    return b * 2\ndef funC(c):\n    return c + 3\nx = funA(funB(funC(1)))\nprint(x)",
+      "options": [
+        "A. 4",
+        "B. 2",
+        "C. 8",
+        "D. 1"
+      ],
+      "correct_answer": "C",
+      "explanation": "funA(funB(funC(1))) in this expression, funC will return 4 which will serve as the argument for funB which will then return 8 and this 8 will serve as the argument for funA. Step 1: x= funA(funB(funC(1))) -> funC returns 4, (c is 1 here as an argument so c+3 will become 4). Step 2: x= funA(funB(4)) -> funB returns 8, (as b*2 =8 and b is 4). Step 3: x= funA(8) -> funA(8) return 8, (the passing argument is 8 which becomes the value of a). So, x will finally get the value 8."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nprint('new' 'line')",
+      "options": [
+        "A. new line",
+        "B. newline",
+        "C. Output equivalent to print 'new\\nline'",
+        "D. Error"
+      ],
+      "correct_answer": "B",
+      "explanation": "String literal separated by whitespace are allowed. They are concatenated."
+    },
+    {
+      "question": "What will be the output of mentioned below code?\nstuff = [[\"aa\", \"bbb\", \"c\", \"d\"], [\"eeeee\", \"ff\"]]\nbiggest = \"\"\nfor i in stuff:\n    for j in i:\n        biggest = biggest if len(biggest) > len(j) else j\nprint(biggest)",
+      "options": [
+        "A. ff",
+        "B. bbb",
+        "C. eeeee",
+        "D. biggest"
+      ],
+      "correct_answer": "C",
+      "explanation": "\"eeeee\" is printed. The biggest variable is initially assigned to the empty string. A nested loop is used to iterate the nested data structure and continuously update the biggest variable with the longest string."
+    },
+    {
+      "question": "Which of the following is an invalid statement?",
+      "options": [
+        "A. a b c = 10000000",
+        "B. a_b_c=1000000",
+        "C. abc=1000000",
+        "D. a,b,c=10000, 2000, 3000"
+      ],
+      "correct_answer": "A",
+      "explanation": "Spaces are not allowed in variable names."
+    },
+    {
+      "question": "What does the following code print?\ny = 55\ndef wow():\n    return y\nprint(wow())",
+      "options": [
+        "A. 55",
+        "B. TypeError",
+        "C. Y",
+        "D. wow()"
+      ],
+      "correct_answer": "A",
+      "explanation": "55 is printed. The variable y is defined in the global scope. Global variables are accessible anywhere in the program, including the local function scope."
+    },
+    {
+      "question": "What does the following code print to the console?\na = {1, 2, 3, 4, 5, 6}\nb = {2, 6}\nprint(a.intersection(b))",
+      "options": [
+        "A. {2, 6}",
+        "B. {1, 2, 3, 4, 5, 6}",
+        "C. a.intersection(b)",
+        "D. SyntaxError"
+      ],
+      "correct_answer": "A",
+      "explanation": "{2, 6} is printed. The intersection() method returns all the elements that are in both set a and set b. Both sets contain 2 and 6."
+    },
+    {
+      "question": "What does the following code print to the console?\nprint(6 + 6 / 3)",
+      "options": [
+        "A. 10",
+        "B. 7",
+        "C. 8.0",
+        "D. 4"
+      ],
+      "correct_answer": "C",
+      "explanation": "8.0 is printed to the console. Python follows the order of operations, so division takes place before addition. Six is divided by three and the resulting quotient is added to six."
+    },
+    {
+      "question": "Which of the following will run without errors?",
+      "options": [
+        "A. round(6352.898,2,5)",
+        "B. round()",
+        "C. round(45.8)",
+        "D. round(abc)"
+      ],
+      "correct_answer": "C",
+      "explanation": "6352.898,2,5 is not a legal number so using round() function on it will produce an error, similarly you cannot use an empty round function, it will produce an error as well. We also do not round letters."
+    },
+    {
+      "question": "X = \"1\"\nY = 10\nPick the code which will produce an error when executed if the values of X and Y are as given above.",
+      "options": [
+        "A. print(str(X)+str(Y))",
+        "B. print(int(X)+int(Y))",
+        "C. print(X+Y)",
+        "D. print(str(X)+int(Y))"
+      ],
+      "correct_answer": "C",
+      "explanation": "strings cannot be concatenated with numbers, neither they can add up to produce any addition. Either both of them must be integers to perform the addition operation or both of them have to be string for concatenation. \"strings cannot be added or concatenated with numbers\"."
+    },
+    {
+      "question": "In Python, what is one function to output content to the console?",
+      "options": [
+        "A. print",
+        "B. console.log",
+        "C. Echo",
+        "D. display"
+      ],
+      "correct_answer": "A",
+      "explanation": "print function is used in python to print the content in output."
+    },
+    {
+      "question": "What code will give nsn in output? Select all that apply\na= \"Tanzania\"\nb= \"Australia\"\nc= \"Canada\"",
+      "options": [
+        "A. print(a[0]+b[1]+c[3])",
+        "B. print(a[0]+b[1]+c[0])",
+        "C. print(a[2]+b[2]+c[2])",
+        "D. print(a[5]+b[2]+c[2])"
+      ],
+      "correct_answer": "C",
+      "explanation": "a[2] will pick the third letter of the string assigned to a, since positioning starts from 0. so when we concatenate a[2], b[2] and c[2] together, it will join n+s+n together to form nsn."
+    },
+    {
+      "question": "What does the following code print to the console?\nif True:\n    print(\"wow awesome\")\nelse:\n    print(\"Oh Damn !!\")",
+      "options": [
+        "A. Oh Damn !!",
+        "B. wow awesome",
+        "C. \"wow awesome\"",
+        "D. \"Oh Damn !!\""
+      ],
+      "correct_answer": "B",
+      "explanation": "wow awesome is printed to the console. We can use True and False directly as condition."
+    }
+  ]
+}

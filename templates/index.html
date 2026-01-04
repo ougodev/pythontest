@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCEP Quiz - Certified Python Programmer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Google Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        .exam-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .exam-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 25px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .exam-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .question-container {
+            display: none;
+        }
+
+        .question-container.active {
+            display: block;
+        }
+
+        .question-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+
+        .question-number {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 5px;
+        }
+
+        .question-text {
+            font-size: 1.3em;
+            line-height: 1.6;
+            white-space: pre-wrap;
+            font-family: 'Courier New', monospace;
+        }
+
+        .options {
+            margin: 30px 0;
+        }
+
+        .option {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.1em;
+        }
+
+        .option:hover {
+            background: #e9ecef;
+            border-color: #667eea;
+            transform: translateX(5px);
+        }
+
+        .option.selected {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .option.correct {
+            background: #28a745;
+            color: white;
+            border-color: #28a745;
+        }
+
+        .option.incorrect {
+            background: #dc3545;
+            color: white;
+            border-color: #dc3545;
+        }
+
+        .explanation {
+            display: none;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .explanation.show {
+            display: block;
+            animation: slideIn 0.3s ease-in;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .explanation-title {
+            font-weight: bold;
+            color: #856404;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .explanation-text {
+            color: #856404;
+            line-height: 1.6;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        .nav-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .nav-btn:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+        }
+
+        .nav-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .progress {
+            background: #e9ecef;
+            height: 8px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            height: 100%;
+            transition: width 0.3s ease;
+        }
+
+        .score {
+            text-align: center;
+            font-size: 2em;
+            color: #667eea;
+            margin: 30px 0;
+        }
+
+        .back-btn {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #5a6268;
+        }
+
+        @media (max-width: 768px) {
+            .card {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            .exam-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <!-- Exam Selection Screen -->
+            <div id="exam-selection" class="exam-selection">
+                <h1>🐍 PCEP Quiz</h1>
+                <p class="subtitle">Certified Python Programmer - Practice Exams</p>
+                <p class="subtitle">Choisissez un examen pour commencer (30 questions par examen)</p>
+                <div class="exam-grid" id="exam-grid"></div>
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="question-container">
+                <button class="back-btn" onclick="goBack()">← Retour aux examens</button>
+                <div class="progress">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="question-header">
+                    <div class="question-number" id="question-number"></div>
+                    <div class="question-text" id="question-text"></div>
+                </div>
+                <div class="options" id="options"></div>
+                <div class="explanation" id="explanation">
+                    <div class="explanation-title">💡 Explication:</div>
+                    <div class="explanation-text" id="explanation-text"></div>
+                </div>
+                <div class="navigation">
+                    <button class="nav-btn" id="prev-btn" onclick="previousQuestion()">⬅ Précédent</button>
+                    <button class="nav-btn" id="next-btn" onclick="nextQuestion()">Suivant ➡</button>
+                </div>
+            </div>
+
+            <!-- Results Screen -->
+            <div id="results-screen" class="question-container">
+                <h1>🎉 Résultats</h1>
+                <div class="score" id="final-score"></div>
+                <div style="text-align: center; margin-top: 30px;">
+                    <button class="nav-btn" onclick="goBack()">Retour aux examens</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentExam = null;
+        let currentQuestion = 0;
+        let questions = [];
+        let userAnswers = [];
+        let score = 0;
+
+        // Load exams on page load
+        window.onload = async () => {
+            const examGrid = document.getElementById('exam-grid');
+            
+            for (let i = 1; i <= 10; i++) {
+                const btn = document.createElement('button');
+                btn.className = 'exam-btn';
+                btn.textContent = `Examen ${i}`;
+                btn.onclick = () => startExam(`exam_${i}`);
+                examGrid.appendChild(btn);
+            }
+        };
+
+        async function startExam(examId) {
+            currentExam = examId;
+            currentQuestion = 0;
+            userAnswers = [];
+            score = 0;
+
+            // Load questions
+            const response = await fetch(`/api/exam/${examId}`);
+            questions = await response.json();
+
+            // Show quiz screen
+            document.getElementById('exam-selection').classList.remove('active');
+            document.getElementById('exam-selection').style.display = 'none';
+            document.getElementById('quiz-screen').classList.add('active');
+            
+            loadQuestion();
+        }
+
+        function loadQuestion() {
+            const question = questions[currentQuestion];
+            
+            document.getElementById('question-number').textContent = 
+                `Question ${currentQuestion + 1} sur ${questions.length}`;
+            document.getElementById('question-text').textContent = question.question;
+            
+            // Update progress
+            const progress = ((currentQuestion + 1) / questions.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+            
+            // Load options
+            const optionsDiv = document.getElementById('options');
+            optionsDiv.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const optionDiv = document.createElement('div');
+                optionDiv.className = 'option';
+                optionDiv.textContent = option;
+                optionDiv.onclick = () => selectAnswer(index, option.charAt(0));
+                
+                if (userAnswers[currentQuestion]) {
+                    if (option.charAt(0) === userAnswers[currentQuestion]) {
+                        optionDiv.classList.add('selected');
+                    }
+                }
+                
+                optionsDiv.appendChild(optionDiv);
+            });
+            
+            // Hide explanation
+            document.getElementById('explanation').classList.remove('show');
+            
+            // Update buttons
+            document.getElementById('prev-btn').disabled = currentQuestion === 0;
+            document.getElementById('next-btn').textContent = 
+                currentQuestion === questions.length - 1 ? 'Terminer' : 'Suivant ➡';
+        }
+
+        async function selectAnswer(index, answer) {
+            // Clear previous selections
+            document.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('selected', 'correct', 'incorrect');
+            });
+            
+            // Mark selected
+            const options = document.querySelectorAll('.option');
+            options[index].classList.add('selected');
+            
+            // Save answer
+            userAnswers[currentQuestion] = answer;
+            
+            // Check answer
+            const response = await fetch('/api/check', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    exam_id: currentExam,
+                    question_index: currentQuestion,
+                    selected_answer: answer
+                })
+            });
+            
+            const result = await response.json();
+            
+            // Show feedback
+            if (result.correct) {
+                options[index].classList.remove('selected');
+                options[index].classList.add('correct');
+            } else {
+                options[index].classList.remove('selected');
+                options[index].classList.add('incorrect');
+                
+                // Highlight correct answer
+                options.forEach(opt => {
+                    if (opt.textContent.charAt(0) === result.correct_answer) {
+                        opt.classList.add('correct');
+                    }
+                });
+            }
+            
+            // Show explanation
+            document.getElementById('explanation-text').textContent = result.explanation;
+            document.getElementById('explanation').classList.add('show');
+        }
+
+        function previousQuestion() {
+            if (currentQuestion > 0) {
+                currentQuestion--;
+                loadQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestion < questions.length - 1) {
+                currentQuestion++;
+                loadQuestion();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            // Calculate score
+            score = 0;
+            userAnswers.forEach((answer, index) => {
+                if (answer === questions[index].correct_answer) {
+                    score++;
+                }
+            });
+            
+            const percentage = ((score / questions.length) * 100).toFixed(1);
+            
+            // Show results screen
+            document.getElementById('quiz-screen').classList.remove('active');
+            document.getElementById('quiz-screen').style.display = 'none';
+            document.getElementById('results-screen').classList.add('active');
+            
+            let emoji = '🎉';
+            let message = 'Excellent!';
+            if (percentage < 70) {
+                emoji = '📚';
+                message = 'Continue de t\'entraîner!';
+            } else if (percentage < 85) {
+                emoji = '👍';
+                message = 'Bon travail!';
+            }
+            
+            document.getElementById('final-score').innerHTML = `
+                ${emoji}<br>
+                ${score} / ${questions.length}<br>
+                ${percentage}%<br>
+                <span style="font-size: 0.5em; color: #666;">${message}</span>
+            `;
+        }
+
+        function goBack() {
+            // Reset state
+            currentExam = null;
+            currentQuestion = 0;
+            questions = [];
+            userAnswers = [];
+            score = 0;
+            
+            // Show exam selection
+            document.getElementById('exam-selection').style.display = 'block';
+            document.getElementById('exam-selection').classList.add('active');
+            document.getElementById('quiz-screen').classList.remove('active');
+            document.getElementById('quiz-screen').style.display = 'none';
+            document.getElementById('results-screen').classList.remove('active');
+            document.getElementById('results-screen').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
